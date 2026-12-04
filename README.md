@@ -4,7 +4,7 @@
 
 | 从这里开始 | 内容 |
 |---|---|
-| [研究问题](research/research_questions.md) · [阶段结论](research/historical_conclusions.md) · [竞争假说](research/competing_hypotheses.md) · [包山人物登记](research/baoshan_person_register.md) · [简223屈宜专题](research/baoshan_223_qu_yi_analysis.md) · [屈宜身份分歧](research/quyi_identity_competing_readings.md) · [贞人跨墓网络与职业传承](research/chu_diviner_networks_and_transmission.md) · [世袭贞人证据链](research/hereditary_diviner_lineage_evidence.md) | 区分史料记载、历史推断和待考线索 |
+| [研究问题](research/research_questions.md) · [阶段结论](research/historical_conclusions.md) · [竞争假说](research/competing_hypotheses.md) · [包山人物登记](research/baoshan_person_register.md) · [简223屈宜专题](research/baoshan_223_qu_yi_analysis.md) · [屈宜身份分歧](research/quyi_identity_competing_readings.md) · [贞人跨墓网络与职业传承](research/chu_diviner_networks_and_transmission.md) · [世袭贞人证据链](research/hereditary_diviner_lineage_evidence.md) · [屈氏宗族礼仪与莫敖世官](research/qu_clan_ritual_lineage.md) | 区分史料记载、历史推断和待考线索 |
 | [世系](genealogy/qu_clan_genealogy.md) · [人物表](genealogy/historical_persons.csv) | 已见人物与尚未建立的亲属关系 |
 | [仪式术语](institutions/wu_xi_zhu_zong_zhenren.md) · [莫敖](institutions/moao.md) · [左徒](institutions/zuotu.md) · [三闾大夫](institutions/sanlu_dafu.md) | 职官对照 |
 | [包山](excavated_sources/baoshan_bamboo_slips.md) · [望山](excavated_sources/wangshan_bamboo_slips.md) · [葛陵](excavated_sources/geling_bamboo_slips.md) · [《楚居》](excavated_sources/qinghua_chuji.md) · [金文](excavated_sources/bronze_inscriptions.md) | 材料索引 |
