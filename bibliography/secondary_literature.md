@@ -69,3 +69,11 @@
 - 《国语·楚语下》观射父论巫觋：“在男曰觋，在女曰巫”：[原文](https://www.shidianguji.com/book/SBCK038/chapter/1j744syacnf3s_39)。
 - 《汉书》卷63《武五子传》：广陵厉王胥迎“女巫李女须”，令其降神祝诅：[原文](https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7063)。
 - 《史记》卷84《屈原贾生列传》：屈原名平、楚之同姓、任楚怀王左徒：[原文](https://zh.wikisource.org/zh-hans/%E5%B1%88%E5%8E%9F%E8%B3%88%E7%94%9F%E5%88%97%E5%82%B3)。
+
+
+## 多路线研究：女性巫职、卜官家族与楚族祖源
+- 《周礼·春官·宗伯》：“男巫”“女巫”职文。女巫掌岁时祓除、衅浴、旱暵舞雩、王后吊丧与祝前、国家大灾歌哭而请；男巫掌望祀、望衍、授号、旁招以茅、冬堂赠、春招弭除病、王吊与祝前：[经文全文](https://zh.wikisource.org/zh-hans/%E5%91%A8%E7%A6%AE/%E6%98%A5%E5%AE%98%E5%AE%97%E4%BC%AF)；[《周礼注疏》](https://zh.wikisource.org/zh-hans/%E5%91%A8%E7%A6%AE%E8%A8%BB%E7%96%8F_%28%E5%BA%95%E6%9C%AC%E4%B8%8D%E8%A9%B3%29/%E5%8D%B7%E4%BA%8C%E5%8D%81%E5%85%AD)。该文本提供礼制框架，需与楚地史料对读。
+- 《左传·昭公十三年》：观从称“臣之先佐开卜”，后被楚平王任为卜尹。可用于研究楚国卜官的家族专业背景：[《春秋左传注疏》古籍影印及释文](https://upload.wikimedia.org/wikipedia/commons/e/e8/NAJDA-274-0117_%E6%98%A5%E7%A7%8B%E5%B7%A6%E6%B0%8F%E5%82%B3%E6%A0%A1%E6%9C%AC12.pdf#page=6)。
+- 刘涛：〈清华简《楚居》中所见巫风考〉，复旦大学出土文献与古文字研究中心，2011年6月19日。讨论“季连初降于山”“妣疠宾于天”“巫并该其胁以楚”，从巫风、神降和巫者疗治角度解释楚族起源叙事：[全文](https://www.fdgwz.org.cn/Web/Show/1558)。
+- 代生：〈清华简《楚居》与楚辞研究三题〉，《济南大学学报（社会科学版）》2016年第26卷第3期，10—14页。摘要明确指出《楚居》可用于研究屈氏来源、楚民族名号与巫咸关系、楚人的来源及楚文化形成：[期刊书目与摘要](https://journal.ujn.edu.cn/zh/article/22533373/)。
+- Monica E. M. Zikpi, “Wanton Goddesses to Unspoken Worthies: Gendered Hermeneutics in the Chu ci zhangju,” *Early China* 41 (2018): 333–374, DOI: 10.1017/eac.2018.1. 第349、351、363页讨论王逸对女性神灵的寓言化处理及女媭的姐姐／女性灵媒解释；注释54引用黄灵庚、过常宝并指出两种解释可并存于早期理解：[全文](https://www.cambridge.org/core/journals/early-china/article/wanton-goddesses-to-unspoken-worthies-gendered-hermeneutics-in-the-chu-ci-zhangju/70EC4E094E7CB52233FAE9C3EE9F5A03)。
