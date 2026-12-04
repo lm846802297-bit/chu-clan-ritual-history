@@ -55,3 +55,17 @@
 - 陈颖飞：《楚官制与世族探研——以几批出土文献为中心》，上海：中西书局，2016年。第四章第二节专论“楚国莫敖与屈氏”，分莫敖源起、传世文献中的莫敖与屈氏、出土文献中的莫敖与屈氏；本轮核对清华大学出土文献研究与保护中心正式目录，正文待取得：[正式目录及后记](https://www.ctwx.tsinghua.edu.cn/info/1012/1410.htm)。
 - 苏建洲：〈也论清华简《系年》“莫敖昜为”〉，复旦大学出土文献与古文字研究中心，2015年1月19日。讨论莫敖职官与屈氏贵族，列举屈瑕、屈重、屈到、屈建及包山简屈昜为：[全文](https://www.fdgwz.org.cn/Web/Show/2426)。
 - 许瑞哲：〈屈原神仙观念来源及其《远游》神游书写探析〉，《逢甲人文社会学报》第50期，2025年，页29–62。第38—40页讨论三闾大夫与昭、屈、景三姓谱属及宗族宗教事务；用于制度背景对读：[全文PDF](https://s3.ap-southeast-1.amazonaws.com/web-content.fcu.edu.tw/wp-content/uploads/sites/43/2025/08/05093213/%E4%BA%BA%E7%A4%BE%E5%AD%B8%E5%A0%B150%E6%9C%9F-%E8%A8%B1%E7%91%9E%E5%93%B2.pdf)。
+
+
+## 屈原巫女假说、性别化灵媒与楚国巫祝
+- Gopal Sukhu, *The Shaman and the Heresiarch: A New Interpretation of the Li sao*. Albany: SUNY Press, 2012. Chapter 3, “The Intergendered Shaman of the Li sao,” pp. 71–86. Sukhu interprets the shifting gender of the poem's protagonist as the changing presentation of a spirit-possessed medium and identifies Ling Jun as a female shaman associated with Qu Yuan. ISBN 978-1-4384-4283-9：[SUNY Press / Columbia University Seminars book record](https://universityseminars.columbia.edu/books/the-shaman-and-the-heresiarch-a-new-interpretation-of-the-li-sao/)；[JSTOR chapter](https://www.jstor.org/stable/jj.18255221.7)。
+- Michael Schimmelpfennig, review of Gopal Sukhu, *The Shaman and the Heresiarch*, *The Journal of Asian Studies* (2014), DOI: 10.1017/S0021911814001260. The review regards Chapter 3's account of the protagonist's gender shifts as an important contribution while criticizing the book's lack of correlating pre-Han sources and some overextended interpretations：[review text](https://www.academia.edu/111293746/The_Shaman_and_the_Heresiarch_A_New_Interpretation_of_the_Li_sao_By_Gopal_Sukhu_Albany_State_University_of_New_York_Press_2012_xii_265_pp_80_00_cloth_24_95_paper_)。
+- Monica E. M. Zikpi, “Wanton Goddesses to Unspoken Worthies: Gendered Hermeneutics in the Chu ci zhangju,” *Early China* 41 (2018): 333–374. DOI: 10.1017/eac.2018.1. Discusses the feminine presentation of the Li Sao speaker, Wang Yi's gendered allegorical readings, and the possibility of reading Nüxu as a female spirit-medium; notes 54–55 cite Huang Linggeng and Guo Changbao：[Cambridge Core](https://www.cambridge.org/core/journals/early-china/article/wanton-goddesses-to-unspoken-worthies-gendered-hermeneutics-in-the-chu-ci-zhangju/70EC4E094E7CB52233FAE9C3EE9F5A03)。
+- 高进雅：〈离骚的巫俗叙事的特征〉，韩文题名「離騷」의 巫俗敍事的 特徵，《中国学研究》第50辑，2009年，页329—353。摘要主张屈原出身世袭巫者家族并任巫职相关官职；摘要未提出屈原为女性：[KCI书目与摘要](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001411404)。
+- 过常宝：《楚辞与原始宗教》，北京：中国人民大学出版社，2014年，ISBN 9787300190495。第二章“屈原的职掌与《天问》的性质”专论屈原与楚国巫史传统；第四章研究《离骚》的祭歌结构、人神恋爱与巫祭意象。Zikpi 2018注释54引用本书第97页作为女媭为巫／灵媒的研究依据：[目录与书目信息](https://www.dedao.cn/ebook/detail?id=BpM1nLOerPa1XOp27zqQ8KGR56loVWrGdg3dLygv94jYmnENDxAMZJBkbNzEblgQ)。
+- 周志颖：〈巫祝传统的消退与屈骚文本的书写〉，《东亚宗教文化研究》3卷1期，2025年，页249—265。DOI: 10.23239/JEARC.2025.3.1.249。讨论屈原的灵均巫师身份、女媭的楚地女巫身份及《离骚》祝祷、占筮、神游结构：[全文](https://www.accesson.kr/jearc/v.3/1/249/58580?view=pubreader)。
+
+## 相关原始材料
+- 《国语·楚语下》观射父论巫觋：“在男曰觋，在女曰巫”：[原文](https://www.shidianguji.com/book/SBCK038/chapter/1j744syacnf3s_39)。
+- 《汉书》卷63《武五子传》：广陵厉王胥迎“女巫李女须”，令其降神祝诅：[原文](https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7063)。
+- 《史记》卷84《屈原贾生列传》：屈原名平、楚之同姓、任楚怀王左徒：[原文](https://zh.wikisource.org/zh-hans/%E5%B1%88%E5%8E%9F%E8%B3%88%E7%94%9F%E5%88%97%E5%82%B3)。
