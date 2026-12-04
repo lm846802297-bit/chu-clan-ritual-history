@@ -1,0 +1,6 @@
+evidence_id,source_type,source,locator,event_or_material_period,transcription,reading_author_or_edition,source_url,grade,person_ids,claim_and_limit
+E001,传世史传,史记,卷84屈原贾生列传,战国晚期,屈原者名平楚之同姓也为楚怀王左徒,司马迁史记网络转录,https://ctext.org/wiki.pl?chapter=691840&if=en,A,P001,文本明言身份与称谓；非同期任命文书
+E002,传世史传,左传,桓公十三年,春秋早期,楚屈瑕伐羅；莫敖狃於蒲騷之役,左传网络转录,https://ctext.org/text.pl?if=gb&node=17295&show=parallel,A,P002,同一叙事连接屈瑕与莫敖；不证明世袭或祭祀职掌
+E003,传世文学,楚辞章句,卷7渔父,文本年代与事件年代须分别复核,子非三閭大夫與,正文短引并非王逸注,https://zh.wikisource.org/zh/%E6%A5%9A%E8%BE%AD%E7%AB%A0%E5%8F%A5/%E5%8D%B707,A,P001,明载对话称谓；不单独证明史实或官制
+E004,出土简牍线索,包山楚简,223,战国楚,未校图版暂留空,待分列原释和各家改释,https://ci.nii.ac.jp/ncid/BC0532275X?l=ja,C,P003,屈宜读法及上下文待复核；不证明同支
+E005,待查线索,屈紃相关材料,未确定,未确定,未校暂留空,待查,,C,P004,不可据此建立祖先关系
