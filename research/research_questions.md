@@ -529,6 +529,8 @@ BALIS申请规格已准备于research/huang_ren'er_2013_three_yue_three_bu_audit
 **当前剩余工作仅一项：**
 取得Sukhu 2012年第一章pp.39–54、第三章pp.71–86原文，逐句核验他如何处理伯庸、肉身出生、神灵降入及正则／灵均名与字对举，并与2017年导论pp.60–64的作者自释对照。
 
+**访问状态已核实：**Google Books仅提供有限预览；JSTOR当前仅有目录和有限章节预览；Perlego列有完整电子书，但需订阅或机构访问，且不能下载为外部PDF/ePub。尚未取得2012年第一章、第三章完整正文。已在sukhu_intergendered_shaman_analysis.md记录访问渠道，后续不再重复无效搜索。
+
 
 ### RQ-108第一轮完成结果：开篇句法与文化记忆控制模型
 
