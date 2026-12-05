@@ -245,3 +245,11 @@
 ## 屈原传记材料来源与汉初形象
 
 - 刘明：〈汉初屈原形象书写与《离骚》早期流传〉，中国社会科学网—《中国社会科学报》，2023年7月19日。文章以贾谊《吊屈原赋》、董仲舒名下《士不遇赋》、严忌《哀时命》为汉初屈原书写的主要材料，并将贾谊“侧闻屈原兮，自沈汨罗”解释为湘水一带的地方记忆；同时比较《吊屈原赋》与《渔父》的表达关系，讨论刘安《离骚传》评语进入《史记》的可能路径。可复用其“早期作品—地方记忆—《离骚》传播—司马迁编纂”的材料排序。核验时须保留两项限制：董仲舒赋的作者归属有争议；“《史记》是第一手史料”的表述应改为“现存最早的系统性传记叙述”，因为司马迁并非战国事件的同期见证者：[全文](https://www.cssn.cn/skgz/bwyc/202307/t20230719_5668974.shtml)。
+
+
+## 早期中国巫者性别、巫仪与文学主体
+
+- Thomas Michael, “Shamanism Theory and the Early Chinese Wu,” *Journal of the American Academy of Religion* 83, no. 3 (2015): 649–696, DOI: 10.1093/jaarel/lfv034. 直接阅读全文。作者区分历史巫者、文学中的巫者形象与“shamanism”理论范畴，主张综合《国语·楚语下》《周礼·春官》和《楚辞·九歌》；指出《楚辞》巫仪描写是文学表现，不是实际仪式现场的民族志：[全文PDF](https://www.academia.edu/26499259/Shamanism_Theory_and_the_Early_Chinese_Wu)。
+- Thomas Michael, “Shamanic Eroticism in the Jiu ge (Nine Songs) of Early China,” *Monumenta Serica* 65, no. 1 (2017): 1–20, DOI: 10.1080/02549948.2017.1309102. 直接阅读全文。作者分析《九歌》中男性／女性巫者与神灵的性别化关系，并明确说明本文不处理《楚辞》及《九歌》的作者、创作和文本传承：[全文](https://www.academia.edu/33288225/Shamanic_Eroticism_in_the_Jiu_ge_Nine_Songs_of_Early_China)。
+- Peter Matthew Romaskiewicz, *Sacred Smells and Strange Scents: Olfactory Imagination in Medieval Chinese Religions*. PhD dissertation, University of California, Santa Barbara, 2022. 直接核对第一章关于巫者香草装饰、芳香水净化的段落及注释214–215。作者指出汉以前巫者材料包含男性与女性，汉代以后巫者身份逐渐更多与女性联系；早期附体机制仍缺乏足够资料：[全文](https://escholarship.org/uc/item/7nx9g6rc)。
+- Lothar von Falkenhausen, “Reflections on the Political Role of Spirit Mediums in Early China: The Wu Officials in the Zhou Li,” *Early China* 20 (1995): 279–300, DOI: 10.1017/S036250280000451X. 目前核对了Cambridge正式摘要及Romaskiewicz 2022年对其pp.288–289、294–295的引用；全文尚待取得。文章分析《周礼》司巫、男巫、女巫职文，作为先秦巫者性别与制度职能研究的基础文献：[Cambridge正式页面](https://www.cambridge.org/core/journals/early-china/article/abs/reflections-on-the-political-role-of-spirit-mediums-in-early-china-the-wu-officials-in-the-zhou-li/5F78B452172098D946342047CC9464FA)。
