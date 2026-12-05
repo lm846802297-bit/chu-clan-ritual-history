@@ -507,3 +507,22 @@ JSTOR 第三章与第七章的公开预览进一步说明，Sukhu 模型不是�
 ### E070 的证据使用范围
 
 E070 继续保留为 Sukhu 2012 年专著记录。本轮补入 JSTOR 第三章与第七章的公开预览内容，并明确标记：原著全文尚未取得；当前可直接核验的是章节预览，完整论证仍需逐页核读。未新增重复证据编号。
+
+
+## 十八、Thomas Michael 2019对Sukhu 2012年理论的直接引述
+
+Thomas Michael, “Shamanism, Eroticism, and Death: The Ritual Structures of the Nine Songs in Comparative Context,” *Religions* 10.1 (2019), article 17, DOI 10.3390/rel10010017，全文开放获取。
+
+Michael第3页直接引用Sukhu 2012年pp.77–78，说明《离骚》与《九歌》共享神灵下降、上升及其与人间主体发生关系的故事框架。Sukhu认为《离骚》像一种新式《九歌》歌辞，其巫仪表层隐藏并表达政治诉求。
+
+Michael第6页对Sukhu的解释提出一个关键观察：Sukhu承认《离骚》的巫仪结构，但最终仍把它重新编码为政治寓言；他对《九歌》的巫仪阅读则更为谨慎。这一评论可用于比较Sukhu如何在两部作品之间分配“实际仪式”与“政治寓言”。
+
+Michael第4页还指出：贾谊的吊屈原文是现存最早的屈原记载；《史记》提供第一篇完整屈原传记，但没有将《九歌》与屈原联系起来。这一材料有助于把屈原历史人格的形成与《九歌》的作者归属分开。
+
+## 十九、SciSpace原著入口的核验状态
+
+新发现的SciSpace页面：[The Shaman and the Heresiarch (2012)](https://scispace.com/papers/the-shaman-and-the-heresiarch-a-new-interpretation-of-the-li-1lzt7bplak)。
+
+页面将该书标注为“Open Access Book”，并显示“PDF”入口。该标记确认存在一个新的PDF访问入口；当前会话未能直接取得可核验的PDF文件，因此仍不能将2012年第一、三、七章标记为全文精读。JSTOR章节预览、2014年书评、Sukhu 2017年作者自释和Michael 2019年对Sukhu的直接引述，仍是当前可核验的文本基础。
+
+若通过该页面成功下载PDF，应优先逐页核对第一章pp.39–54、第三章pp.71–86和第七章pp.145–164。
