@@ -208,3 +208,5 @@
 - 二玄社：〈簡牘名蹟選〉全12册系列官方说明，介绍现场对原简近距离摄影，彩色图版放大约300%—400%，释文刊于对应图版页：[系列说明](https://www.nigensha.co.jp/book/b559193.html)。其中第3册《簡牘名蹟選3：湖北篇〈一〉戦国》收录郭店楚简、包山楚简、望山楚简，ISBN 9784544002430，A4、72页：[第3册书目](https://www.nigensha.co.jp/book/b559196.html)。
 
 - 北京航空航天大学图书馆数据库导航：〈读秀学术搜索〉。数据库索引结果列出读秀，旧版资源元数据标注正式采购并说明校外CARSI/Shibboleth/VPN访问；当前资源详情页直接访问显示“正在建设中”，实际服务状态需通过北航机构认证确认：[数据库导航](https://lib.buaa.edu.cn/db/)；[资源详情页](https://lib.buaa.edu.cn/db/detail?id=27)。读秀登录页提供机构用户及CARSI登录入口：[读秀登录](https://www.duxiu.com/login.jsp)。
+
+- 陈炫玮2015年PDF第40页与第42页的文本层异文：第40页引简225作“顾与卫妆……殇东陵连遣子发”；第42页作“殇东陵连曹子发”，并称“此人担任连曹”，注释37引用1991年《包山楚简》第35页。页面图像仍待独立核验：[第40页](https://teric.naer.edu.tw/wSite/PDFReader?fileName=1525852824381&format=pdf&xmlId=2005867#page=40)；[第42页](https://teric.naer.edu.tw/wSite/PDFReader?fileName=1525852824381&format=pdf&xmlId=2005867#page=42)。
