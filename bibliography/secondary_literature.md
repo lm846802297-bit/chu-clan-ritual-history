@@ -261,6 +261,12 @@
 - 闻一多：〈跋《高禖郊社祖庙通考》〉，《清华学报》（1937），p.466。跋语称深疑屈原为楚之巫官；支持巫官背景，不直接说明屈原是生理女性。当前通过谭小华、敖依昌2015年论文第65页引文核验。
 - 谭小华、敖依昌：〈浸润于巫文化中的楚文化探析〉，《西华大学学报（哲学社会科学版）》34卷3期（2015）：61–67。第65页“媒巫屈原与《离骚》”完整引陈梦家与闻一多，并将“高唐—高禖、三闾—三户”联系起来。该文延续并发展陈氏解释，不是独立先秦史料：[期刊PDF](https://aj.xhu.edu.cn/xhdxxbzskb/cn/article/pdf/preview/d6fed811-1c23-459f-81fd-d2ddc265583e.pdf)。
 - Gopal Sukhu, *The Songs of Chu: An Anthology of Ancient Chinese Poetry by Qu Yuan and Others*. New York: Columbia University Press, 2017. Introduction, pp.60–64; notes p.80. Sukhu本人明确把〈离骚〉主体解释为男性神灵郑则与女性巫者灵均的复合体，并说明该寓言故事不同于《史记》所记屈原生平：[出版社正式书目](https://cup.columbia.edu/book/the-songs-of-chu/9780231166065/)。
-- 鄭毓瑜：〈神女論述與性別演義——以屈原、宋玉賦為主的討論〉，《婦女與兩性學刊》第8期（1997）：55–75。作者认为屈原与楚王均为男性，女性化意象是男性臣子在政治关系中的性别角色演义：[全文PDF](https://jwgs.psc.ntu.edu.tw/wp-content/uploads/2019/06/10183922-199704-x-8-55-75-a.pdf)。
+- 鄭毓瑜：〈神女論述與性別演義——以屈原、宋玉賦為主的討論〉，《婦女與兩性學刊》第8期（1997）：55–75。已取得并直接阅读全文。第55页讨论“余”的女性化身体与“吾”求宓妃的男性行动位置；第58页明确认为屈原与楚王均为男性，并将女性化意象解释为君臣政治对话中的性别身份筹码；第58–60页以自叙结构、自重与自恋解释香草佩饰，不认为装饰行为必然具有女性性别指涉；第61–62页比较“求女”与“求君”，将“同志”解释为同心同道的政治伙伴。作者明确指出，仅凭《离骚》本文不能证明屈原必定采用女子替身：[原刊全文PDF](https://jwgs.psc.ntu.edu.tw/wp-content/uploads/2019/06/10183922-199704-x-8-55-75-a.pdf)。
 - 許瑞哲：〈屈原神仙觀念來源及其〈遠遊〉神遊書寫探析〉，《逢甲人文社會學報》第50期（2025）：29–62。作者综合屈氏人物、屈宜占筮、左徒和三闾职务，认为屈原熟悉巫史传统；同时引用过常宝、汤漳平、赵沛霖等意见，区分管理宗族宗教事务与原始意义上的职业巫师：[全文PDF](https://s3.ap-southeast-1.amazonaws.com/web-content.fcu.edu.tw/wp-content/uploads/sites/43/2025/08/05093213/%E4%BA%BA%E7%A4%BE%E5%AD%B8%E5%A0%B150%E6%9C%9F-%E8%A8%B1%E7%91%9E%E5%93%B2.pdf)。
 - 周建忠：〈屈原仕履考〉，2005年。文章主张王逸关于三闾掌王族昭、屈、景三姓的记载可信，并指出将左徒与三闾大夫职掌简单等同存在方法论问题。当前使用的是网络转载文本，原刊刊期与页码待核：[转载文本](https://www.lsqn.cn/wenhua/gdwx/200908/143540.html)。
+
+
+## Sukhu理论的学术谱系与后续自释
+
+- Gopal Sukhu, *Attraction, Reversal and Repulsion: Prolegomena to the Li Sao*. PhD dissertation, Columbia University, 1993. Columbia大学东亚语言与文化系官方学位论文目录记录其毕业日期为1993年2月10日、导师Paul Rouzer及论文题名；当前书目记录显示论文为microform，全文尚未取得。该论文是2012年专著的早期研究前身：[Columbia官方论文目录](https://www1.columbia.edu/cu/ealac/dissertations.html)；[馆藏与版本信息](https://openlibrary.org/authors/OL6992121A/Gopal_Sukhu)。
+- Gopal Sukhu, “Nine Songs, Li sao, and Qu Yuan: The Ancient Art of Misreading,” in *A Companion to World Literature*, first published 19 December 2019, DOI: 10.1002/9781118635193.ctwl0039. 官方摘要将《九歌》称为巫仪歌辞，将《离骚》解释为以《九歌》为基础的寓言，并主张以字面、历史化阅读揭示传统注释未能解释的寓言结构。该章是Sukhu 2012年模型的后续理论概括；当前取得摘要和书目信息，完整章节尚未取得：[Wiley正式页面](https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118635193.ctwl0039)。
