@@ -86,3 +86,20 @@
 - 《汉书》卷63《武五子传》：广陵厉王刘胥迎楚地女巫李女须，令其降神祝诅并祷巫山：[原文](https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7063)。
 - 《汉书》卷97上《外戚传上·孝武陈皇后》：女子楚服等参与宫廷巫蛊祠祭祝诅。王子今2010年论文引录原文。
 - 《后汉书》卷82下《方术列传》：徐登“本女子，化为丈夫。善为巫术”，与赵炳共同疗治疾疫：[原文](https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B782%E4%B8%8B)。
+
+
+## 《楚居》女性祖先、巫者与丽季段考释
+- 清华大学出土文献研究与保护中心编、李学勤主编：《清华大学藏战国竹简（壹）》，上海：中西书局，2010年，《楚居》页180—194。原简释文及整理者注释的底本：[清华大学出版社前言与释文节选](https://www.tup.tsinghua.edu.cn/upload/books/yz/071131-01.pdf#page=48)；[《楚居》全文转写](https://zh.wikisource.org/zh-hans/清华简/楚居)。
+- 李学勤：〈论清华简《楚居》中的古史传说〉，《中国史研究》2011年第1期。讨论季连、妣隹、穴酓、妣列及楚族世系：[全文](https://bnuhh.bnu.edu.cn/zgsxs/38428.html)。
+- 刘涛：〈清华简《楚居》中所见巫风考〉，复旦大学出土文献与古文字研究中心，2011年。将“溃”释为溃烂，认为妣列参与祭天祀地巫术，专业巫师为实际操作者：[全文](https://www.fdgwz.org.cn/Web/Show/1558)。
+- 王伟：〈清华简《楚居》札记——楚人女性祖先和古史传说〉，复旦大学出土文献与古文字研究中心，2011年6月9日。对读《楚居》与《帝系》《世本》《史记·楚世家》的胁生传统：[全文](https://www.fdgwz.org.cn/Web/Show/1527)。
+- 夏麦陵：〈初读清华简《楚居》的古史传说〉，复旦大学出土文献与古文字研究中心，2012年10月27日。讨论妣隹、妣列的家族身份，并指出“妣”可称在世母亲：[全文](https://www.fdgwz.org.cn/Web/Show/1952)。
+- 郭伟川：〈清华简《楚居》丽季段考释〉，收入清华大学出土文献研究与保护中心编、李学勤主编《出土文献》第五辑，上海：中西书局，2014年。该辑出版于2014年10月；清华大学网站2018年4月26日公布本文PDF。文章讨论“丽不从行”“溃自■出”“妣列宾于天”及“巫并该其胁以楚”：[正式目录](https://www.ctwx.tsinghua.edu.cn/info/1012/1393.htm)；[全文PDF](https://www.ctwx.tsinghua.edu.cn/__local/B/C0/53/162E5BE1859FBD811EF26F5B633_4DBAADEE_F3DC.pdf)。
+- 王宁：〈楚简中的“灵”与“天灵”补说〉，复旦大学出土文献与古文字研究中心，2013年1月27日。曾提出将“妣列宾于天𠳄”连读为“天灵”，但评论者指出宋华强《新蔡葛陵楚简初探》相关讨论后，王宁明确撤回“𠳄”释为“灵”的部分；仅作为学术史及撤回记录：[原文与作者撤回说明](https://www.fdgwz.org.cn/Web/Show/2007)。
+- 宋华强：《新蔡葛陵楚简初探》，武汉：武汉大学出版社，2010年。王宁2013年评论指出该书第285—289页涉及相关字形；本项目尚未取得该页原书，列为下一步核查。
+- 付梅颦：〈东周时期楚国后妃称谓体系的变化〉，复旦大学出土文献与古文字研究中心，2025年4月10日网络首发。利用包山M2、新蔡葛陵楚简及青铜器铭文，讨论夫人、王后及贵族女性祭祀对象：[全文](https://fdgwz.org.cn/Web/Show/11252)。
+
+## 《楚居》“降”与《离骚》灵媒解释
+- Gopal Sukhu, *The Shaman and the Heresiarch: A New Interpretation of the Li sao*. Albany: SUNY Press, 2012, Chapter 3 “The Intergendered Shaman of the Li sao,” pp. 71–86; Chapter 7 “Shaman Xian's Domain,” pp. 145–164. JSTOR章节目录及摘要：[第三章](https://www.jstor.org/stable/jj.18255221.7)；[全书目录及章节](https://www.jstor.org/stable/jj.18255221)。
+- Michael Schimmelpfennig, review of Gopal Sukhu, *The Shaman and the Heresiarch*, *The Journal of Asian Studies* 73.4 (2014): 1122–1123, DOI: 10.1017/S0021911814001260. 书评概述Sukhu将“降”解释为神灵下降，并提出郑则之灵进入女性巫者灵均：[书评](https://www.academia.edu/111293746/The_Shaman_and_the_Heresiarch_A_New_Interpretation_of_the_Li_sao_By_Gopal_Sukhu_Albany_State_University_of_New_York_Press_2012_xii_265_pp_80_00_cloth_24_95_paper_)。
+- 王逸：《楚辞章句》卷一《离骚》。“惟庚寅吾以降”注为“庚寅日降下”及“下母之体”；“皇览揆余初度”“肇锡余以嘉名”被解释为父亲观察出生时日并赐名；“正则”为名、“灵均”为字：[《文选》卷32王逸注](https://zh.wikisource.org/zh-hans/昭明文选/卷32)。
