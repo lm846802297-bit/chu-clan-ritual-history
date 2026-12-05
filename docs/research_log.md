@@ -989,3 +989,14 @@
 - 更新research/lisao_opening_naming_grammar_audit.md、research/sukhu_intergendered_shaman_analysis.md、research/qu_yuan_female_shaman_verdict.md和RQ-108。
 - 当前模型比较增加Kern文化记忆模型作为控制路线：它解释英雄主体与历史作者的区分及全诗性别／声音变化，但不把英雄解释为女性巫者，也不提出郑则—灵均附体模型。
 - 证据编号保持：E243饶宗颐1946年反驳；E244 Kern 2022；E245汪瑗《楚辞集解》与《楚辞蒙引》。
+
+
+## 2026-12-06：Sukhu 2012年原著章节访问状态核验
+
+- 复查Google Books、JSTOR与Perlego官方页面。
+- Google Books仅提供有限预览，精选页主要为标题页、目录、索引和参考文献；第一章pp.39–54、第三章pp.71–86未见完整章节。
+- JSTOR提供目录及有限章节预览，当前公开页面未提供完整章节正文。
+- Perlego列有完整电子书，但需要订阅或机构访问；平台说明电子书不能下载为外部PDF/ePub文件，只能在其平台／应用内阅读。
+- SciSpace页面作为检索入口保留，但未取得可核验的原著章节正文，不标记为全文来源。
+- 更新research/sukhu_intergendered_shaman_analysis.md和RQ-108，避免后续重复搜索。
+- 当前剩余工作精确限定为取得Sukhu 2012年第一章与第三章全文；已完成的2017年作者自释、2014年书评、Chen Mengjia、Zheng Yuyu、Wang Yi、Wang Yuan及Kern材料不再重复审查。
