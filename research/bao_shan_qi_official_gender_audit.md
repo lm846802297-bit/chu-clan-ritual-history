@@ -42,7 +42,7 @@ https://s3.ap-southeast-1.amazonaws.com/web-content.fcu.edu.tw/wp-content/upload
 
 两篇研究对部分简号的人名、地名释读不同：
 
-| 简号 | 刘信芳1997 | 詹今慧2024 |
+| 简号 | 刘信芳1997 | 詹今慧2009 |
 |---|---|---|
 | 19 | 郑正妻刘席 | （鄢）县正婁 |
 | 66 | 郑正妻申 | 郧县正妻郑（蔡）玄 |
