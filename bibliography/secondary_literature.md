@@ -282,3 +282,12 @@
 
 - Martin Kern, “Cultural Memory and the Epic in Early Chinese Literature: The Case of Qu Yuan and the Lisao,” *Journal of Chinese Literature and Culture* 9.1 (April 2022): 131–169, DOI: 10.1215/23290048-9681189。已直接阅读全文。pp.140–141将开篇三个诗节解释为神圣祖源英雄的表演性降临，七个第一人称代词共同指向被记忆的英雄；同页将全诗解释为多来源、模块化、作者不确定的复合文本与汉代文化记忆话语。p.156比较“余”与“吾”的语用分布，并指出全诗声音、视角和性别变化。该模型区分诗歌英雄与历史作者，但不把英雄解释为女性巫者，也不提出郑则—灵均附体模型：[全文PDF](https://mkern.scholar.princeton.edu/sites/g/files/toruqf2716/files/mkern/files/cultural_memory_and_the_epic.pdf)。
 - 熊良智：〈《楚辞集解》刻本的几个问题〉，《四川师范大学学报（社会科学版）》21卷4期（1994）。该文确认《楚辞集解》为明代汪瑗著作，约成书于1548年，万历年间有初刻、补刻两种版本：[全文PDF](https://wkxb.sicnu.edu.cn/Publish/201603/20160323153121656.pdf)。
+
+
+## 陈梦家媒巫说的原刊性别细节与后续研究
+
+- 陈梦家：〈高禖郊社祖庙通考〉，《清华学报》第12卷第3期（1937），pp.445–459，第四节“楚之高禖——说屈原三闾大夫为媒巫”，重点pp.452–454。原刊p.453把《离骚》第一人称的服饰佩饰、蛾眉、“善淫”谣诼和言行解释为女巫；p.454将三闾—三户—高禖联系起来，提出三闾大夫掌男女高禖、属于古代媒巫。脚注（18）又提出“媒巫为男巫而作姻娶之状者”，显示其媒巫模型允许男性巫者承担婚配仪式角色：[原刊p.453](https://upload.wikimedia.org/wikipedia/commons/7/75/NLC404-01J000012-8664_%E6%B8%85%E8%8F%AF%E5%AD%B8%E5%A0%B1_1937%E5%B9%B412%E5%8D%B73%E6%9C%9F.pdf#page=12)；[原刊p.454](https://upload.wikimedia.org/wikipedia/commons/7/75/NLC404-01J000012-8664_%E6%B8%85%E8%8F%AF%E5%AD%B8%E5%A0%B1_1937%E5%B9%B412%E5%8D%B73%E6%9C%9F.pdf#page=13)。
+- 闻一多：〈跋《高禖郊社祖庙通考》〉，《清华学报》第12卷第3期（1937），原刊p.466附近。闻氏先区分《离骚》作者与《史记》屈原，再在接受“三户即三闾”的条件下认可屈原作为三闾大夫具有巫官身份：[原刊扫描](https://upload.wikimedia.org/wikipedia/commons/7/75/NLC404-01J000012-8664_%E6%B8%85%E8%8F%AF%E5%AD%B8%E5%A0%B1_1937%E5%B9%B412%E5%8D%B73%E6%9C%9F.pdf#page=25)。
+- 谭小华、敖依昌：〈浸润于巫文化中的楚文化探析〉，《西华大学学报（哲学社会科学版）》34卷3期（2015）：61–67，重点p.65。作者以“媒巫屈原与《离骚》”为题转述陈梦家和闻一多；其正文引用没有展开陈氏脚注（18）的男性巫者线索：[全文PDF](https://aj.xhu.edu.cn/xhdxxbzskb/cn/article/pdf/preview/d6fed811-1c23-459f-81fd-d2ddc265583e.pdf)。
+- 张艳：〈巫官身份主导下的心理机制及屈原自沉的文化成因〉，《北方论丛》2023年第5期。作者主张屈原原为巫官，依据出生占筮、伯庸命名、楚地巫鬼传统、《离骚》祭歌结构及左徒、三闾职务；其论证将历史屈原定位为巫官，没有提出他是生理女性：[全文页面（摘要及部分正文）](https://www.fx361.com/page/2024/0101/22827300.shtml)。
+- Thomas Michael, “Shamanism, Eroticism, and Death: The Ritual Structures of the Nine Songs in Comparative Context,” *Religions* 10.1 (2019), article 17, DOI 10.3390/rel10010017. 第3–6页直接引用Sukhu 2012年pp.77–78，讨论《离骚》与《九歌》的神灵下降／上升叙事框架及巫仪表层—政治寓言解释；第4页指出贾谊吊屈原文是现存最早屈原记载，《史记》未将《九歌》与屈原联系：[开放获取全文](https://mdpi-res.com/d_attachment/religions/religions-10-00017/article_deploy/religions-10-00017.pdf?version=1545986089)。
