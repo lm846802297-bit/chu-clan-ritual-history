@@ -103,3 +103,5 @@
 - Gopal Sukhu, *The Shaman and the Heresiarch: A New Interpretation of the Li sao*. Albany: SUNY Press, 2012, Chapter 3 “The Intergendered Shaman of the Li sao,” pp. 71–86; Chapter 7 “Shaman Xian's Domain,” pp. 145–164. JSTOR章节目录及摘要：[第三章](https://www.jstor.org/stable/jj.18255221.7)；[全书目录及章节](https://www.jstor.org/stable/jj.18255221)。
 - Michael Schimmelpfennig, review of Gopal Sukhu, *The Shaman and the Heresiarch*, *The Journal of Asian Studies* 73.4 (2014): 1122–1123, DOI: 10.1017/S0021911814001260. 书评概述Sukhu将“降”解释为神灵下降，并提出郑则之灵进入女性巫者灵均：[书评](https://www.academia.edu/111293746/The_Shaman_and_the_Heresiarch_A_New_Interpretation_of_the_Li_sao_By_Gopal_Sukhu_Albany_State_University_of_New_York_Press_2012_xii_265_pp_80_00_cloth_24_95_paper_)。
 - 王逸：《楚辞章句》卷一《离骚》。“惟庚寅吾以降”注为“庚寅日降下”及“下母之体”；“皇览揆余初度”“肇锡余以嘉名”被解释为父亲观察出生时日并赐名；“正则”为名、“灵均”为字：[《文选》卷32王逸注](https://zh.wikisource.org/zh-hans/昭明文选/卷32)。
+
+- 陈民镇：〈清华简《楚居》集释〉，复旦大学出土文献与古文字研究中心，2011年9月23日网络首发。对“妣列宾于天”有集释和按语；陈民镇将其理解为上达天庭而非死亡婉称，类比甲骨卜辞“宾于帝”：[全文与附件入口](https://www.fdgwz.org.cn/Web/Show/1663)。郭伟川2014年论文亦转述该观点。
