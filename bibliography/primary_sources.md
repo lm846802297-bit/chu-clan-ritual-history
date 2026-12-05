@@ -46,3 +46,10 @@
 - [汪瑗《楚辞集解》卷一](https://www.shidianguji.com/book/CADAL02060438/chapter/1lmqecd1aawbu)：提出“名原字平”的异说，但仍把名与字归于同一个“余”。
 - [汪瑗《楚辞蒙引》卷上](https://www.shidianguji.com/book/NA11072/chapter/1ko0kwgsg7q5f)：讨论名与字的礼制源流及“名者己之所以自称，字者人之所以称己”。
 - [《国语·楚语下》](https://zh.wikisource.org/zh-hans/國語_(四部叢刊本)/卷第十八)：对照“如是则明神降之，在男曰觋，在女曰巫”，区分神灵为主语的降神句式。
+
+
+## 陈梦家1937年“媒巫屈原”说原刊影像
+
+- [陈梦家《高禖郊社祖庙通考》p.453](https://upload.wikimedia.org/wikipedia/commons/7/75/NLC404-01J000012-8664_%E6%B8%85%E8%8F%AF%E5%AD%B8%E5%A0%B1_1937%E5%B9%B412%E5%8D%B73%E6%9C%9F.pdf#page=12)：《离骚》主体的灵均、服饰、蛾眉、“善淫”及女巫言行解释。
+- [陈梦家《高禖郊社祖庙通考》p.454](https://upload.wikimedia.org/wikipedia/commons/7/75/NLC404-01J000012-8664_%E6%B8%85%E8%8F%AF%E5%AD%B8%E5%A0%B1_1937%E5%B9%B412%E5%8D%B73%E6%9C%9F.pdf#page=13)：三闾—三户—高禖—媒巫推论及脚注（18）关于男性巫者执行姻娶仪式的线索。
+- [闻一多1937年跋语](https://upload.wikimedia.org/wikipedia/commons/7/75/NLC404-01J000012-8664_%E6%B8%85%E8%8F%AF%E5%AD%B8%E5%A0%B1_1937%E5%B9%B412%E5%8D%B73%E6%9C%9F.pdf#page=25)：区分《离骚》作者与《史记》屈原，并条件性讨论屈原的巫官身份。
