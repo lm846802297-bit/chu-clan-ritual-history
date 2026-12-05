@@ -105,3 +105,5 @@
 - 王逸：《楚辞章句》卷一《离骚》。“惟庚寅吾以降”注为“庚寅日降下”及“下母之体”；“皇览揆余初度”“肇锡余以嘉名”被解释为父亲观察出生时日并赐名；“正则”为名、“灵均”为字：[《文选》卷32王逸注](https://zh.wikisource.org/zh-hans/昭明文选/卷32)。
 
 - 陈民镇：〈清华简《楚居》集释〉，复旦大学出土文献与古文字研究中心，2011年9月23日网络首发。对“妣列宾于天”有集释和按语；陈民镇将其理解为上达天庭而非死亡婉称，类比甲骨卜辞“宾于帝”：[全文与附件入口](https://www.fdgwz.org.cn/Web/Show/1663)。郭伟川2014年论文亦转述该观点。
+
+- Gopal Sukhu, *The Shaman and the Heresiarch: A New Interpretation of the Li sao*. Albany: SUNY Press, 2012. Chapter 1, “Wang Yi and Han Dynasty Classical Commentary,” pp. 39–54, argues against Wang Yi's birth reading of “降”; Chapter 3, “The Intergendered Shaman of the Li sao,” pp. 71–86, develops the spirit-possessed medium and gender-shift interpretation; Chapter 7, “Shaman Xian's Domain,” pp. 145–164, applies the model to the journeys. The chapter structure is confirmed by the book's JSTOR contents and Schimmelpfennig's review：[JSTOR](https://www.jstor.org/stable/jj.18255221)；[review](https://www.academia.edu/111293746/The_Shaman_and_the_Heresiarch_A_New_Interpretation_of_the_Li_sao_By_Gopal_Sukhu_Albany_State_University_of_New_York_Press_2012_xii_265_pp_80_00_cloth_24_95_paper_)。
