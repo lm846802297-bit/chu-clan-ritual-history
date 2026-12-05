@@ -77,3 +77,12 @@
 - 刘涛：〈清华简《楚居》中所见巫风考〉，复旦大学出土文献与古文字研究中心，2011年6月19日。讨论“季连初降于山”“妣疠宾于天”“巫并该其胁以楚”，从巫风、神降和巫者疗治角度解释楚族起源叙事：[全文](https://www.fdgwz.org.cn/Web/Show/1558)。
 - 代生：〈清华简《楚居》与楚辞研究三题〉，《济南大学学报（社会科学版）》2016年第26卷第3期，10—14页。摘要明确指出《楚居》可用于研究屈氏来源、楚民族名号与巫咸关系、楚人的来源及楚文化形成：[期刊书目与摘要](https://journal.ujn.edu.cn/zh/article/22533373/)。
 - Monica E. M. Zikpi, “Wanton Goddesses to Unspoken Worthies: Gendered Hermeneutics in the Chu ci zhangju,” *Early China* 41 (2018): 333–374, DOI: 10.1017/eac.2018.1. 第349、351、363页讨论王逸对女性神灵的寓言化处理及女媭的姐姐／女性灵媒解释；注释54引用黄灵庚、过常宝并指出两种解释可并存于早期理解：[全文](https://www.cambridge.org/core/journals/early-china/article/wanton-goddesses-to-unspoken-worthies-gendered-hermeneutics-in-the-chu-ci-zhangju/70EC4E094E7CB52233FAE9C3EE9F5A03)。
+
+
+## 女性巫者历史身份与仪式性别
+- 王子今：〈战国秦汉时期的女巫〉，中国社会科学网所存全文PDF。讨论《国语·楚语下》男觋女巫称谓、汉初国家祠祝官与女巫、陈皇后宫廷巫蛊、楚地女巫李女须、西门豹治邺的大巫妪及女性弟子：[全文PDF](https://www.sinoss.net/uploadfile/2010/1130/2918.pdf)。当前可核作者、题名及全文，原刊卷期信息尚未从PDF确认。
+- 李贞德：〈汉唐之间的女性医疗照顾者〉，《台大历史学报》第23期，1999年6月，页123–156。附表将徐登列为东汉末闽中、由女性转为男性的巫者；正文讨论其“本女子，化为丈夫”及以巫术治病：[全文PDF](https://www11.ihp.sinica.edu.tw/storage/w2_file/2192Pprypye.pdf)。
+- 《史记》卷28《封禅书》：汉初长安设置“祠祝官、女巫”；《史记》卷126《滑稽列传》褚少孙补述西门豹治邺的大巫妪及女弟子：[卷126原文](https://zh.wikisource.org/zh-hans/%E5%8F%B2%E8%A8%98/%E5%8D%B7126)。
+- 《汉书》卷63《武五子传》：广陵厉王刘胥迎楚地女巫李女须，令其降神祝诅并祷巫山：[原文](https://zh.wikisource.org/zh-hans/%E6%BC%A2%E6%9B%B8/%E5%8D%B7063)。
+- 《汉书》卷97上《外戚传上·孝武陈皇后》：女子楚服等参与宫廷巫蛊祠祭祝诅。王子今2010年论文引录原文。
+- 《后汉书》卷82下《方术列传》：徐登“本女子，化为丈夫。善为巫术”，与赵炳共同疗治疾疫：[原文](https://zh.wikisource.org/zh-hans/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B782%E4%B8%8B)。
