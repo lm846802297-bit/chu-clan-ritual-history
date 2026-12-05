@@ -302,3 +302,6 @@
 - 朱彦民：〈先秦时期婚姻中媒人演论〉，《中原文化研究》2024年第2期（第12卷，总第68期）：58–66，文章编号2095-5669(2024)02-0058-09。作者区分高禖女神、周代媒氏官职和婚姻使者；提出媒氏长官可能为贵族女性（推测）；又据《仪礼》《左传》指出诸侯婚姻中由男性卿大夫担任使者／中介。男性婚姻中介不等于男巫：[全文PDF](https://www.zywhyj.cn/Uploads/PdfFile/2024-03-27/6603cfa42de49.pdf)。
 - Shutan (Rita) Ren, “Gender Performance on the Stage of Chinese Opera: A Historical Analysis of the Cross-Dressing Repertoire,” *Performance Research* 29.1 (2024): 51–58, DOI 10.1080/13528165.2024.2408112。作者将戏曲反串追溯到早期巫仪，并以《九歌》华丽服饰和舞蹈解释早期性别越界；诗歌文本没有明确标记表演者性别，故其周代反串说应作为现代理论解释而非直接原始证据：[全文PDF](https://www.tandfonline.com/doi/pdf/10.1080/13528165.2024.2408112?needAccess=true)。
 - Michael James Winkelman, “Chinese Wu, Ritualists and Shamans: An Ethnological Analysis,” *Religions* 14.7 (2023), article 852, DOI 10.3390/rel14070852。区分商周男性觋、女性巫、国家巫职和战国女性宫廷巫者；讨论女性巫者被男性神灵附体的模式。该文支持女性灵媒—男性神灵的比较模型，不证明历史屈原为女性或男巫穿女装：[开放获取全文](https://www.mdpi.com/2077-1444/14/7/852)。
+
+
+- 魯瑞菁：《楚辭騷心論（諷諫抒情與神話儀式）》，上海：上海书店出版社，2016，325页，ISBN 9787545813500。公开目录列出第四章《离骚》“飞天”与“求女”仪式析探、第六章《离骚》衣饰论、第七章《九歌》香草论。此为鲁瑞菁同主题后出著作；现有书目资料未证明其逐字重印2002年《楚辞文心论》，故不能替代2002年原版pp.22–23的核验。[美商天龙图书网书目与目录](https://tl.zxhsd.com/kgsm/ts/big5/2016/11/17/3681120.shtml)；[东方书店书目与目录](https://www.toho-shoten.co.jp/toho-web/search/detail?bookType=ch&id=423183)。
