@@ -204,3 +204,5 @@
 - CJBnet简帛全文查询系统：〈包山楚简：2号墓“卜筮祭祷”〉，简224、225。两支简均在人员列表“暊”之后和“禱”之前显示相同构形编码“與止”；页面凡例说明构件标注方式及隶形不确定字的标记：[全文页面](https://cjbnet.org/shnew-work/search.php?gen=baoshan&gid=17&module=bs_full&st=view)。
 - 引得市数据库：〈包山楚简图版释文索引〉，第4页第10行简225、第5页第2行简224。两简图版1/释文1分别为0177/0035，图版2/释文2为0868/0642，图版3/释文3为0488/0237；《十四种》均为0094，李守奎均为0584，张显成均为0750，朱晓雪分别为0852/0851：[第4页](https://www.mebag.com/index/bamboo_baoshan/List.asp?key1=&key2=&key3=&key4=name&page=4)；[第5页](https://www.mebag.com/index/bamboo_baoshan/List.asp?key1=&key2=&key3=&key4=name&page=5)；[数据库发布说明](https://ebag2007.blogspot.com/2019/03/)。
 - 陈伟、彭浩主编：《楚地出土战国简册合集（六）：包山楚墓竹简》，文物出版社，2024年。前言记载2004年拍摄部分包山简红外及数码照片、2018年对湖北省博物馆保存的全部包山竹简进行红外扫描；图版部分在常规照片或红外扫描影像中择优刊布：[前言与书讯](https://www.sohu.com/a/768060779_121124388)；[武汉大学官方出版消息](https://news.whu.edu.cn/info/1015/454957.htm)；[图版选图说明](https://m.dushu.com/book/14170335/)。
+
+- 二玄社：〈簡牘名蹟選〉全12册系列官方说明，介绍现场对原简近距离摄影，彩色图版放大约300%—400%，释文刊于对应图版页：[系列说明](https://www.nigensha.co.jp/book/b559193.html)。其中第3册《簡牘名蹟選3：湖北篇〈一〉戦国》收录郭店楚简、包山楚简、望山楚简，ISBN 9784544002430，A4、72页：[第3册书目](https://www.nigensha.co.jp/book/b559196.html)。
