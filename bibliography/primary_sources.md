@@ -53,3 +53,12 @@
 - [陈梦家《高禖郊社祖庙通考》p.453](https://upload.wikimedia.org/wikipedia/commons/7/75/NLC404-01J000012-8664_%E6%B8%85%E8%8F%AF%E5%AD%B8%E5%A0%B1_1937%E5%B9%B412%E5%8D%B73%E6%9C%9F.pdf#page=12)：《离骚》主体的灵均、服饰、蛾眉、“善淫”及女巫言行解释。
 - [陈梦家《高禖郊社祖庙通考》p.454](https://upload.wikimedia.org/wikipedia/commons/7/75/NLC404-01J000012-8664_%E6%B8%85%E8%8F%AF%E5%AD%B8%E5%A0%B1_1937%E5%B9%B412%E5%8D%B73%E6%9C%9F.pdf#page=13)：三闾—三户—高禖—媒巫推论及脚注（18）关于男性巫者执行姻娶仪式的线索。
 - [闻一多1937年跋语](https://upload.wikimedia.org/wikipedia/commons/7/75/NLC404-01J000012-8664_%E6%B8%85%E8%8F%AF%E5%AD%B8%E5%A0%B1_1937%E5%B9%B412%E5%8D%B73%E6%9C%9F.pdf#page=25)：区分《离骚》作者与《史记》屈原，并条件性讨论屈原的巫官身份。
+
+
+## 高禖、媒氏、婚姻使者与男性巫者女性化装扮
+
+- [《礼记·月令》](https://ctext.org/liji/yue-ling/zhs)：仲春玄鸟至日太牢祀高禖，天子亲往、后妃率九嫔御；郑玄注补充“大祝酌酒”，应与男巫职文区分。
+- [《周礼·地官·媒氏》](https://www.shidianguji.com/ens/book/SK0302/chapter/1l9sbrgamwbhy)：记媒氏掌万民婚姻登记、促婚、撮合无夫家男女及争讼处理；职文未称媒氏为巫或觋。
+- [《仪礼·士昏礼》](https://zh.wikisource.org/zh-hans/仪礼_(四部丛刊本)/卷第二)：记“昏礼下达，纳采用雁”及男方使者参与纳采等礼；郑玄注说明先由媒氏通言，女方许可后再遣使者纳采。
+- [《左传》婚姻使者材料](https://www.zywhyj.cn/Uploads/PdfFile/2024-03-27/6603cfa42de49.pdf)：朱彦民2024年文章引《左传·成公八年》《昭公三年》，记华元、公孙寿、韩起、晏婴等男性卿大夫参与诸侯婚姻沟通。
+- [《太平广记》卷283《许至雍》](https://ctext.org/taiping-guangji/283/xuzhiyong)：记男巫赵十四及其男性弟子“皆妇人装”前往吴太伯庙；后文记赵十四主持招魂。属于后世比较材料。
