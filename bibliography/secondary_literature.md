@@ -240,3 +240,8 @@
 - 杨宇洁：〈论屈原传记的多元化衍生〉，《西安石油大学学报（社会科学版）》2024年第1期，33卷，页114—121、128。作者讨论《史记》屈原传记的叙事抵牾，以及刘向、班固、王逸、洪兴祖等对屈原传记的不同材料选择和改编：[期刊正式页面](https://xass.cbpt.cnki.net/portal/journal/portal/client/paper/8d5ed32a061a818a34daeafce741a1a3)。
 - Meihui Liu, “Was Suicide the Only Ending?: Plural ‘Qu Yuan’ Figures and Sima Qian’s Choice,” *Early China*, First View, 27 July 2026, pp.1–28, DOI: 10.1017/eac.2026.10040. 作者从《史记》材料异质性与《楚辞》多个第一人称抒情主体出发，重新讨论屈原传记建构：[Cambridge Core](https://www.cambridge.org/core/journals/early-china/article/abs/was-suicide-the-only-ending-plural-qu-yuan-figures-and-sima-qians-choice/3EEAF12A6C26D1A676BD24C6C888A60E)。
 - 周建忠：〈屈原世系考〉，《江苏师范大学学报（哲学社会科学版）》2017年第3期。南通大学楚辞研究中心发布作者成果介绍，说明该文四万余字，综合出土文献与传统文献考述屈氏世系：[作者机构成果消息](https://ccyjzx.ntu.edu.cn/2017/0627/c4889a134881/page.htm)。
+
+
+## 屈原传记材料来源与汉初形象
+
+- 刘明：〈汉初屈原形象书写与《离骚》早期流传〉，中国社会科学网—《中国社会科学报》，2023年7月19日。文章以贾谊《吊屈原赋》、董仲舒名下《士不遇赋》、严忌《哀时命》为汉初屈原书写的主要材料，并将贾谊“侧闻屈原兮，自沈汨罗”解释为湘水一带的地方记忆；同时比较《吊屈原赋》与《渔父》的表达关系，讨论刘安《离骚传》评语进入《史记》的可能路径。可复用其“早期作品—地方记忆—《离骚》传播—司马迁编纂”的材料排序。核验时须保留两项限制：董仲舒赋的作者归属有争议；“《史记》是第一手史料”的表述应改为“现存最早的系统性传记叙述”，因为司马迁并非战国事件的同期见证者：[全文](https://www.cssn.cn/skgz/bwyc/202307/t20230719_5668974.shtml)。
