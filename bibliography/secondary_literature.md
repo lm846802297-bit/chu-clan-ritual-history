@@ -270,3 +270,9 @@
 
 - Gopal Sukhu, *Attraction, Reversal and Repulsion: Prolegomena to the Li Sao*. PhD dissertation, Columbia University, 1993. Columbia大学东亚语言与文化系官方学位论文目录记录其毕业日期为1993年2月10日、导师Paul Rouzer及论文题名；当前书目记录显示论文为microform，全文尚未取得。该论文是2012年专著的早期研究前身：[Columbia官方论文目录](https://www1.columbia.edu/cu/ealac/dissertations.html)；[馆藏与版本信息](https://openlibrary.org/authors/OL6992121A/Gopal_Sukhu)。
 - Gopal Sukhu, “Nine Songs, Li sao, and Qu Yuan: The Ancient Art of Misreading,” in *A Companion to World Literature*, first published 19 December 2019, DOI: 10.1002/9781118635193.ctwl0039. 官方摘要将《九歌》称为巫仪歌辞，将《离骚》解释为以《九歌》为基础的寓言，并主张以字面、历史化阅读揭示传统注释未能解释的寓言结构。该章是Sukhu 2012年模型的后续理论概括；当前取得摘要和书目信息，完整章节尚未取得：[Wiley正式页面](https://onlinelibrary.wiley.com/doi/abs/10.1002/9781118635193.ctwl0039)。
+
+
+## 陈梦家“三闾—三户—高禖”媒巫说的原刊与反驳
+
+- 陈梦家：〈高禖郊社祖庙通考〉，《清华学报》第12卷第3期（1937），pp.445–459，重点第四部分“楚之高禖——说屈原三闾大夫为媒巫”，pp.452–454。已直接核对原刊扫描第453–454页。陈梦家引用钱穆“三闾即三户”地理说，将三户山定位为高禖之处，并推论三闾大夫掌男女高禖、属于古代媒巫：[原刊扫描第453页](https://upload.wikimedia.org/wikipedia/commons/7/75/NLC404-01J000012-8664_%E6%B8%85%E8%8F%AF%E5%AD%B8%E5%A0%B1_1937%E5%B9%B412%E5%8D%B73%E6%9C%9F.pdf#page=12)；[第454页](https://upload.wikimedia.org/wikipedia/commons/7/75/NLC404-01J000012-8664_%E6%B8%85%E8%8F%AF%E5%AD%B8%E5%A0%B1_1937%E5%B9%B412%E5%8D%B73%E6%9C%9F.pdf#page=13)。
+- 饶宗颐：《楚辞地理考》，上海：商务印书馆，1946年初版，卷上“自序”及“三闾与屈原放居汉北考”，pp.46–47；附录“三问辨”，约p.51。饶宗颐明确反对钱穆“三闾即三户”说：三闾指楚昭、屈、景三大公族，三户是《左传·哀公四年》已有的地名；《渔父》“子非三闾大夫与？何故至于斯？”中的三闾指旧职，“斯”指江潭、湘流一带的放逐地点：[原书第46页](https://upload.wikimedia.org/wikipedia/commons/9/90/NLC416-05jh000475-16040_%E6%A5%9A%E8%BE%AD%E5%9C%B0%E7%90%86%E8%80%83.pdf#page=56)；[附录“三问辨”](https://upload.wikimedia.org/wikipedia/commons/9/90/NLC416-05jh000475-16040_%E6%A5%9A%E8%BE%AD%E5%9C%B0%E7%90%86%E8%80%83.pdf#page=51)。
