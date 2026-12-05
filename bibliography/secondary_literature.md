@@ -276,3 +276,9 @@
 
 - 陈梦家：〈高禖郊社祖庙通考〉，《清华学报》第12卷第3期（1937），pp.445–459，重点第四部分“楚之高禖——说屈原三闾大夫为媒巫”，pp.452–454。已直接核对原刊扫描第453–454页。陈梦家引用钱穆“三闾即三户”地理说，将三户山定位为高禖之处，并推论三闾大夫掌男女高禖、属于古代媒巫：[原刊扫描第453页](https://upload.wikimedia.org/wikipedia/commons/7/75/NLC404-01J000012-8664_%E6%B8%85%E8%8F%AF%E5%AD%B8%E5%A0%B1_1937%E5%B9%B412%E5%8D%B73%E6%9C%9F.pdf#page=12)；[第454页](https://upload.wikimedia.org/wikipedia/commons/7/75/NLC404-01J000012-8664_%E6%B8%85%E8%8F%AF%E5%AD%B8%E5%A0%B1_1937%E5%B9%B412%E5%8D%B73%E6%9C%9F.pdf#page=13)。
 - 饶宗颐：《楚辞地理考》，上海：商务印书馆，1946年初版，卷上“自序”及“三闾与屈原放居汉北考”，pp.46–47；附录“三问辨”，约p.51。饶宗颐明确反对钱穆“三闾即三户”说：三闾指楚昭、屈、景三大公族，三户是《左传·哀公四年》已有的地名；《渔父》“子非三闾大夫与？何故至于斯？”中的三闾指旧职，“斯”指江潭、湘流一带的放逐地点：[原书第46页](https://upload.wikimedia.org/wikipedia/commons/9/90/NLC416-05jh000475-16040_%E6%A5%9A%E8%BE%AD%E5%9C%B0%E7%90%86%E8%80%83.pdf#page=56)；[附录“三问辨”](https://upload.wikimedia.org/wikipedia/commons/9/90/NLC416-05jh000475-16040_%E6%A5%9A%E8%BE%AD%E5%9C%B0%E7%90%86%E8%80%83.pdf#page=51)。
+
+
+## 《离骚》开篇的表演性、命名与文化记忆
+
+- Martin Kern, “Cultural Memory and the Epic in Early Chinese Literature: The Case of Qu Yuan and the Lisao,” *Journal of Chinese Literature and Culture* 9.1 (April 2022): 131–169, DOI: 10.1215/23290048-9681189。柯马丁将开篇理解为神圣血统的英雄在吉日降临并自我介绍，指出七个第一人称代词共同指向一个被记忆的英雄，且这一身份呈现具有表演性；他将《离骚》视为模块化、复合且分布式的文化记忆文本：[全文PDF](https://mkern.scholar.princeton.edu/sites/g/files/toruqf2716/files/mkern/files/cultural_memory_and_the_epic.pdf)。
+- 熊良智：〈《楚辞集解》刻本的几个问题〉，《四川师范大学学报（社会科学版）》21卷4期（1994）。该文确认《楚辞集解》为明代汪瑗著作，约成书于1548年，万历年间有初刻、补刻两种版本：[全文PDF](https://wkxb.sicnu.edu.cn/Publish/201603/20160323153121656.pdf)。
