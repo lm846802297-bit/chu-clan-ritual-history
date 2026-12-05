@@ -280,5 +280,5 @@
 
 ## 《离骚》开篇的表演性、命名与文化记忆
 
-- Martin Kern, “Cultural Memory and the Epic in Early Chinese Literature: The Case of Qu Yuan and the Lisao,” *Journal of Chinese Literature and Culture* 9.1 (April 2022): 131–169, DOI: 10.1215/23290048-9681189。柯马丁将开篇理解为神圣血统的英雄在吉日降临并自我介绍，指出七个第一人称代词共同指向一个被记忆的英雄，且这一身份呈现具有表演性；他将《离骚》视为模块化、复合且分布式的文化记忆文本：[全文PDF](https://mkern.scholar.princeton.edu/sites/g/files/toruqf2716/files/mkern/files/cultural_memory_and_the_epic.pdf)。
+- Martin Kern, “Cultural Memory and the Epic in Early Chinese Literature: The Case of Qu Yuan and the Lisao,” *Journal of Chinese Literature and Culture* 9.1 (April 2022): 131–169, DOI: 10.1215/23290048-9681189。已直接阅读全文。pp.140–141将开篇三个诗节解释为神圣祖源英雄的表演性降临，七个第一人称代词共同指向被记忆的英雄；同页将全诗解释为多来源、模块化、作者不确定的复合文本与汉代文化记忆话语。p.156比较“余”与“吾”的语用分布，并指出全诗声音、视角和性别变化。该模型区分诗歌英雄与历史作者，但不把英雄解释为女性巫者，也不提出郑则—灵均附体模型：[全文PDF](https://mkern.scholar.princeton.edu/sites/g/files/toruqf2716/files/mkern/files/cultural_memory_and_the_epic.pdf)。
 - 熊良智：〈《楚辞集解》刻本的几个问题〉，《四川师范大学学报（社会科学版）》21卷4期（1994）。该文确认《楚辞集解》为明代汪瑗著作，约成书于1548年，万历年间有初刻、补刻两种版本：[全文PDF](https://wkxb.sicnu.edu.cn/Publish/201603/20160323153121656.pdf)。
