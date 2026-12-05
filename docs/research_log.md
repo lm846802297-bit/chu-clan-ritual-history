@@ -159,3 +159,8 @@
 - 证据登记：E097—E102
 - 人物索引：P044—P046
 - 同步更新：research_questions.md、historical_conclusions.md、unresolved_claims.md、secondary_literature.md
+
+## 2026-12-05：证据登记表结构复核
+- 在本轮完整CSV验收中发现E055与E056之间存在一行重复表头；删除该重复表头。
+- 重新按引号规则检查全部记录字段数，102条证据记录均为11列。
+- 检查证据编号E001—E102，无重复编号、无缺号。
