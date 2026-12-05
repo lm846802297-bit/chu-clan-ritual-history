@@ -4,8 +4,9 @@
 
 Gopal Sukhu, *The Shaman and the Heresiarch: A New Interpretation of the Li sao* (SUNY Press, 2012).
 
-- Chapter 3: “The Intergendered Shaman of the Li sao,” pp. 71–86.
-- Chapter 7: “Shaman Xian's Domain: The First and Second Journeys,” pp. 145–164.
+- Chapter 1: “Wang Yi and Han Dynasty Classical Commentary,” pp. 39–54; the book review identifies this as the main discussion challenging Wang Yi's birth reading of “降”.
+- Chapter 3: “The Intergendered Shaman of the Li sao,” pp. 71–86; develops the gender-shifting spirit-medium interpretation.
+- Chapter 7: “Shaman Xian's Domain: The First and Second Journeys,” pp. 145–164; applies the model to the journeys and ritual speech.
 
 当前可核对的材料包括：
 1. Schimmelpfennig 2014年书评对第一章、第三章和第七章论证结构的概述；
