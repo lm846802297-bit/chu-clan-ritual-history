@@ -305,3 +305,10 @@
 
 
 - 魯瑞菁：《楚辭騷心論（諷諫抒情與神話儀式）》，上海：上海书店出版社，2016，325页，ISBN 9787545813500。公开目录列出第四章《离骚》“飞天”与“求女”仪式析探、第六章《离骚》衣饰论、第七章《九歌》香草论。此为鲁瑞菁同主题后出著作；现有书目资料未证明其逐字重印2002年《楚辞文心论》，故不能替代2002年原版pp.22–23的核验。[美商天龙图书网书目与目录](https://tl.zxhsd.com/kgsm/ts/big5/2016/11/17/3681120.shtml)；[东方书店书目与目录](https://www.toho-shoten.co.jp/toho-web/search/detail?bookType=ch&id=423183)。
+
+## 《九歌》仪式角色与巫觋性别
+
+- Gábor Kósa, “The Shaman and the Spirits: The Meaning of the Word ‘ling’ in the ‘Jiu ge’ Poems,” *Acta Orientalia Academiae Scientiarum Hungaricae* 56, nos. 2–4 (2003): 275–294. 对王逸将《九歌》“灵”解释为巫者提出训诂质疑：[全文 PDF](https://real.mtak.hu/46605/1/aorient.56.2003.2-4.13.pdf)。
+- Thomas Michael, “Examining Erotic Images and Features of Chinese Shamanism in the Nine Songs of the Songs of the South,” *Journal of Daesoon Thought and the Religions of East Asia* 4, no. 1 (2024): 97–120. 提出《九歌》三篇男性媒巫神游、六篇女性媒巫受神或随神神游的结构模型；作者明确承认文本缺少舞台指示，性别分配依赖解释性推断。DOI: 10.25050/JDTREA.2024.4.1.97。
+- 梅琼林：《离骚：原型追索——兼论求女之本真意涵》，《学术月刊》1998年第5期。提出男女巫者分工及《离骚》抒情主体的性别化角色解释：[转载全文](https://www.aisixiang.com/data/91151.html)。
+- 周志颖：“The Fading of the Tradition of Witchcraft and the Writing of the Qu Yuan's Texts（巫祝传统的消退与屈骚文本的书写）,” *Journal of East Asian Religions and Cultures* 3, no. 1 (2025): 249–265. 提出屈原具有“灵均”巫师身份、女媭可能为楚地女巫的解释；该文已在证据表 E053、E058、E149、E154 中记录。DOI: 10.23239/JEARC.2025.3.1.249。
