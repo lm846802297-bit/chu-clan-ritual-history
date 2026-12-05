@@ -312,3 +312,11 @@
 - Thomas Michael, “Examining Erotic Images and Features of Chinese Shamanism in the Nine Songs of the Songs of the South,” *Journal of Daesoon Thought and the Religions of East Asia* 4, no. 1 (2024): 97–120. 提出《九歌》三篇男性媒巫神游、六篇女性媒巫受神或随神神游的结构模型；作者明确承认文本缺少舞台指示，性别分配依赖解释性推断。DOI: 10.25050/JDTREA.2024.4.1.97。
 - 梅琼林：《离骚：原型追索——兼论求女之本真意涵》，《学术月刊》1998年第5期。提出男女巫者分工及《离骚》抒情主体的性别化角色解释：[转载全文](https://www.aisixiang.com/data/91151.html)。
 - 周志颖：“The Fading of the Tradition of Witchcraft and the Writing of the Qu Yuan's Texts（巫祝传统的消退与屈骚文本的书写）,” *Journal of East Asian Religions and Cultures* 3, no. 1 (2025): 249–265. 提出屈原具有“灵均”巫师身份、女媭可能为楚地女巫的解释；该文已在证据表 E053、E058、E149、E154 中记录。DOI: 10.23239/JEARC.2025.3.1.249。
+
+## 男性仪式人员承担女性角色的比较研究
+
+- 萧梅：〈“巫乐”的比较：执仪者的身份与性别〉，原载《民族艺术》2012年第2期；上海音乐学院网页于2021年转载。讨论壮族、越南仪式中的男性童子女性化装束，并引述《太平广记》及湖南衡州男巫“男做女装”的记录：[全文](https://zgysyyw.shcmusic.edu.cn/2026/0124/c455a60135/page.htm)。
+- 张亮采：《中国风俗史》，1911年初版；东方出版社1996年重印本，第四编第十三节“淫祀与巫觋”，p.202。记湖南衡州“男做女装”的巫仪舞蹈。当前通过萧梅2012年文章转引，原版页图待核。
+- 刘晓春：〈客家山歌的传承方式——以梅州市与兴国县为对象〉，中国非物质文化遗产网，2009年5月7日。引黄钊《石窟一徵》卷三，记觋公门徒装扮觋婆并执行赎魂歌舞：[全文](https://www.ihchina.cn/project_details/8329/)。
+- Karen Laughlin and Eva Wong, “Feminism and/in Taoism,” in *Feminism and World Religions*, ed. Arvind Sharma and Katherine K. Young (Albany: SUNY Press, 1999), Chapter 4, pp.148–178. Max Dashu 2011年文章转引其p.152关于《离骚》和《春秋》男性巫者女性化的主张；原章尚未取得，具体先秦文本出处待核：[JSTOR章节](https://www.jstor.org/stable/jj.18252948.8)。
+- Shutan (Rita) Ren, “Gender Performance on the Stage of Chinese Opera: A Historical Analysis of the Cross-Dressing Repertoire,” *Performance Research* 29.1 (2024): 51–58. 将戏曲反串追溯至早期巫仪，但《九歌》服饰与舞姿本身没有标记表演者生理性别；该论证应作为现代历史重建而非直接先秦证据。DOI: 10.1080/13528165.2024.2408112。
