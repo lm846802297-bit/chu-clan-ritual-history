@@ -107,3 +107,15 @@
 - 陈民镇：〈清华简《楚居》集释〉，复旦大学出土文献与古文字研究中心，2011年9月23日网络首发。对“妣列宾于天”有集释和按语；陈民镇将其理解为上达天庭而非死亡婉称，类比甲骨卜辞“宾于帝”：[全文与附件入口](https://www.fdgwz.org.cn/Web/Show/1663)。郭伟川2014年论文亦转述该观点。
 
 - Gopal Sukhu, *The Shaman and the Heresiarch: A New Interpretation of the Li sao*. Albany: SUNY Press, 2012. Chapter 1, “Wang Yi and Han Dynasty Classical Commentary,” pp. 39–54, argues against Wang Yi's birth reading of “降”; Chapter 3, “The Intergendered Shaman of the Li sao,” pp. 71–86, develops the spirit-possessed medium and gender-shift interpretation; Chapter 7, “Shaman Xian's Domain,” pp. 145–164, applies the model to the journeys. The chapter structure is confirmed by the book's JSTOR contents and Schimmelpfennig's review：[JSTOR](https://www.jstor.org/stable/jj.18255221)；[review](https://www.academia.edu/111293746/The_Shaman_and_the_Heresiarch_A_New_Interpretation_of_the_Li_sao_By_Gopal_Sukhu_Albany_State_University_of_New_York_Press_2012_xii_265_pp_80_00_cloth_24_95_paper_)。
+
+
+## 秦简《日书》中的女性巫者与楚简性别标记
+- 睡虎地秦墓竹简整理小组：《睡虎地秦墓竹简》，北京：文物出版社，1990年，《日书》甲种P.191—192、P.198—199，乙种P.239、P.251—254。中央研究院历史语言研究所文物图象研究室数字释文可逐条核对“妻为巫”“女子为巫”“男为觋，女为巫”：[数字释文](https://w9.ihp.sinica.edu.tw/wenwu/posts/320)。
+- 湖北省博物馆：〈湖北省博物馆发布云梦睡虎地M11最新研究成果〉，湖北省文化和旅游厅，2024年3月26日。报告墓主喜卒于秦始皇三十年（前217年），骨骼鉴定为男性，约45—50岁：[官方报道](https://wlt.hubei.gov.cn/bmdt/xydt/202403/t20240326_5133527.shtml)。
+- 李亚光：〈两周时期农业家庭中女性的地位和作用研究〉，2021年在线文本。第74段引用睡虎地秦简《日书》“妻为巫”“女子为巫”及“男为觋、女为巫”材料；本项目以原始简文为依据，二手文仅作研究史入口：[全文](https://www.aisixiang.com/data/130487.html)。
+- 李守奎：〈清华简《系年》“莫嚣昜为”考论〉，《中原文化研究》2014年第2期，50—54页。第139—141行引用包山简7，释为“焉命大莫嚣屈昜为命邦人入其弱典”，可用于校正网络转写中误作“女命”的文本：[全文](https://www.fdgwz.org.cn/Web/Show/2259)。
+- 复旦大学出土文献与古文字研究中心研究生读书会：〈清华简《楚居》研读札记〉，2011年。将简3“巫并”改释为“巫咸”，理由包括字形及“巫某”人名结构：[全文](https://www.fdgwz.org.cn/Web/Show/1353)。
+- 王伟：〈清华简《楚居》札记——楚人女性祖先和古史传说〉，2011年。采用“巫咸”释读：[全文](https://www.fdgwz.org.cn/Web/Show/1527)。
+- 代生：〈清华简《楚居》与楚辞研究三题〉，《济南大学学报（社会科学版）》2016年第26卷第3期，10—14页。将《楚居》相关字释为“巫咸”，并讨论巫咸与楚辞关系：[期刊全文信息](https://journal.ujn.edu.cn/zh/article/22533373/)。
+- 刘涛：〈清华简《楚居》中所见巫风考〉，2011年。沿用“巫并”释读，将其解释为专业巫者实施包裹、疗治的仪式动作：[全文](https://www.fdgwz.org.cn/Web/Show/1558)。
+- 《九店楚简》：湖北省文物考古研究所整理，中华书局2000年。M56为战国晚期楚墓，出土《日书》及《告武夷》祷告文；可参李家浩整理本及晏昌贵《巫鬼与淫祀：楚简所见方术宗教考》（武汉大学出版社，2010年）第一章、第三章。
