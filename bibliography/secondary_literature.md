@@ -320,3 +320,9 @@
 - 刘晓春：〈客家山歌的传承方式——以梅州市与兴国县为对象〉，中国非物质文化遗产网，2009年5月7日。引黄钊《石窟一徵》卷三，记觋公门徒装扮觋婆并执行赎魂歌舞：[全文](https://www.ihchina.cn/project_details/8329/)。
 - Karen Laughlin and Eva Wong, “Feminism and/in Taoism,” in *Feminism and World Religions*, ed. Arvind Sharma and Katherine K. Young (Albany: SUNY Press, 1999), Chapter 4, pp.148–178. Max Dashu 2011年文章转引其p.152关于《离骚》和《春秋》男性巫者女性化的主张；原章尚未取得，具体先秦文本出处待核：[JSTOR章节](https://www.jstor.org/stable/jj.18252948.8)。
 - Shutan (Rita) Ren, “Gender Performance on the Stage of Chinese Opera: A Historical Analysis of the Cross-Dressing Repertoire,” *Performance Research* 29.1 (2024): 51–58. 将戏曲反串追溯至早期巫仪，但《九歌》服饰与舞姿本身没有标记表演者生理性别；该论证应作为现代历史重建而非直接先秦证据。DOI: 10.1080/13528165.2024.2408112。
+
+## 嘉靖衡州巫觋女装记录与《离骚》巫仪解释
+
+- 福満正博：〈中国湖南省の儺堂戯について〉，*山梨県立女子短期大学紀要* 25 (1991)，pp.24–25。直接引录嘉靖《衡州府志》卷四“岁晚用巫者……男作女粧”，讨论湖南巫觋仪式中的男性女性化装束及傩仪表演：[全文PDF](https://www.i-repository.net/il/user_contents/02/G0000632repository/jtk1992002.pdf)。
+- Max Dashu, “Wu: Female Shamans of Ancient China” (2011), pp.5, 12. 第5页转引Laughlin与Wong 1999年p.152关于《离骚》《春秋》男性巫者女性化的主张；第12页另引Schafer 1951年p.159关于中南部及十八世纪广东、厦门的后世例子。两条引用链必须分开核验：[全文PDF](https://www.jewildewarezelf.nl/wildewarezelf/wp-content/uploads/2016/02/female-shamans-china.pdf)。
+- Edward H. Schafer, “Ritual Exposure in Ancient China,” *Harvard Journal of Asiatic Studies* 14, nos. 1–2 (1951): 130–184. 本轮通过Dashu 2011年p.12核对其p.159引文，所举男巫女性化材料涉及中国中南部、十八世纪广东和厦门后世记录；尚未取得Schafer原文p.159页图，故该处暂按二手引文登记。
