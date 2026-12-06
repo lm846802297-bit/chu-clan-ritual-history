@@ -326,3 +326,11 @@
 - 福満正博：〈中国湖南省の儺堂戯について〉，*山梨県立女子短期大学紀要* 25 (1991)，pp.24–25。直接引录嘉靖《衡州府志》卷四“岁晚用巫者……男作女粧”，讨论湖南巫觋仪式中的男性女性化装束及傩仪表演：[全文PDF](https://www.i-repository.net/il/user_contents/02/G0000632repository/jtk1992002.pdf)。
 - Max Dashu, “Wu: Female Shamans of Ancient China” (2011), pp.5, 12. 第5页转引Laughlin与Wong 1999年p.152关于《离骚》《春秋》男性巫者女性化的主张；第12页另引Schafer 1951年p.159关于中南部及十八世纪广东、厦门的后世例子。两条引用链必须分开核验：[全文PDF](https://www.jewildewarezelf.nl/wildewarezelf/wp-content/uploads/2016/02/female-shamans-china.pdf)。
 - Edward H. Schafer, “Ritual Exposure in Ancient China,” *Harvard Journal of Asiatic Studies* 14, nos. 1–2 (1951): 130–184. 本轮通过Dashu 2011年p.12核对其p.159引文，所举男巫女性化材料涉及中国中南部、十八世纪广东和厦门后世记录；尚未取得Schafer原文p.159页图，故该处暂按二手引文登记。
+
+## 嘉靖《长沙府志》与早期湘中方志的版本、馆藏及点校资料
+
+- 湖南省地方志编纂院：〈明嘉靖《长沙府志》（一）〉，2022年11月22日。梁小进、范洁点校，公布六卷目录、潘镒序、徐一鸣叙及引志；卷五含《正祀纪》《兵防纪》《名胜纪》：[点校序文与目录](https://dfz.hunan.gov.cn/dfz/tslm_71564/dfzs/jz/202211/t20221122_29134396.html)。
+- 湖南省地方志编纂院：〈［嘉靖］长沙府志六卷〉，2025年3月14日。确认始修于嘉靖十二年（1533）、翌年成书付梓；提要列正祀纪祠庙、屈原等丘墓内容：[书目与内容提要](https://dfz.hunan.gov.cn/dfz/tslm_71564/dfzs/jz/202503/t20250314_33612703.html)。
+- 湖南省地方志编纂院：〈湖南现存旧方志列表〉，2026年9月10日。确认嘉靖长沙府志卷五胶卷、嘉靖茶陵州志天一阁藏本、弘治衡山县志北京及上海图书馆藏本与胶卷、民国十三年续修铅印本等馆藏线索：[官方目录](https://dfz.hunan.gov.cn/xxgk_71525/dfzsjfb/202609/t20260910_34060716.html)。
+- 湖南省地方志编纂院：〈长沙现存最早的地方志——明·嘉靖《长沙府志》〉，2025年。介绍2017年梁小进、范洁点校本由湖南师范大学出版社出版，约29.7万字，并说明原志影印及整理过程：[版本介绍](https://zhongguodiqing.cn/dqwh/dqwh_zszg/202504/t20250421_5870080.shtml)。
+- 《乾隆长沙府志》卷十五《典礼志》，识典古籍数字文本。可用于研究后出长沙官方祀典如何记载屈贾祠、灵妃庙及官方祭祀程序；不是嘉靖卷五的替代文本：[全文](https://www.shidianguji.com/book/HY4610/chapter/1kskk3siyw2sl)。
