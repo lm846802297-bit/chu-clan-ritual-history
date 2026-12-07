@@ -37,3 +37,7 @@
 ## 第二十六轮：1983年考古报告与墓碑编号对应
 
 新增报告：[第二十六轮：1983年考古报告、墓号体系与清代碑刻对应审查](research/qu_yuan_excavation_register_and_stele_mapping_round26.md)。
+
+## 第二十七轮：1986年考古报告内容交叉核验
+
+新增报告：[第二十七轮：1986年汨罗山墓葬发掘报告的公开材料复核](research/qu_yuan_1986_excavation_report_content_crosscheck_round27.md)。
