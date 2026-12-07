@@ -24,3 +24,8 @@
 
 
 [屈原墓葬与遗骸证据审查（第二十三轮）](research/qu_yuan_tomb_and_remains_evidence_audit_round23.md) · 汨罗山、乌龟山、河泊潭与秭归候选墓地的身份和生理性别证据审查。
+
+
+## 第二十四轮：屈原冢历史地理定位
+
+新增报告：`research/qu_yuan_tomb_geography_triangulation_round24.md`。

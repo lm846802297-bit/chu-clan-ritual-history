@@ -351,3 +351,10 @@
 - [岳阳市市、县级文物保护单位一览表](https://www.yueyang.gov.cn/yywh/whyc/wh/content_381927.html)：列乌龟山战国墓群、河泊坛遗址、晒尸墩遗址。
 - [屈原文化：后世纪念](https://www.ycbwg.com/collections/quyuan_culture/detail.html?id=4&type=4)，宜昌博物馆：记秭归凤凰山屈原墓重建于1827年，1976年及2006年迁建。
 - 彭仁满：《中国第一屈原墓的千古疑案》，《新湖南》，2024-04-10：https://www.hunantoday.cn/news/xhn/202404/19742602.html。提出河泊潭与乌龟山候选墓地的地方历史地理解释；作为待检验假说，不作为墓主人考古鉴定。
+
+
+- [CHGIS：湘阴县（590—952）](https://tgaz.fudan.edu.cn/tgaz/placename/hvd_41749)：记录历史县治空间点和白鸟潭、古罗城、城江城等多种复原；编者注明各说互异，暂采白鸟潭说。
+- [湘阴县历史沿革](https://www.xiangyin.gov.cn/31122/31123/31125/content_2299790.html)，湘阴县政府2026年资料：记591年古罗城、625年城江城、953年白茅城、1135年今县城。
+- [岳阳市文物保护单位名录](https://www.yueyang.gov.cn/yywh/whyc/wh/content_381927.html)：列城江城遗址（今川山坪镇常公村）及汨罗山战国墓。
+- [罗子国城遗址](https://daj.yueyang.gov.cn/6658/60205/content_1664484.html)，岳阳市档案局：将古罗城定位于今屈原管理区马头槽，记1957年试掘、1994年科学发掘。
+- 陈连洛，〈从大同北魏永固陵制看古代的长度单位〉，《山西大同大学学报（社会科学版）》2009年第3期；《计量学报》转载说明：https://www.jlxbzz.cn/zonghexinwen/2022/0424/822.html。
