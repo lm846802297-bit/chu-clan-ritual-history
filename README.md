@@ -21,3 +21,43 @@
 
 
 [秦简女性巫者与楚国比较](research/qin_rishu_female_wu_comparison.md) · 秦简《日书》中的女巫职业分类及其与楚国巫觋制度的对读。
+
+
+[屈原墓葬与遗骸证据审查（第二十三轮）](research/qu_yuan_tomb_and_remains_evidence_audit_round23.md) · 汨罗山、乌龟山、河泊潭与秭归候选墓地的身份和生理性别证据审查。
+
+
+## 第二十四轮：屈原冢历史地理定位
+
+新增报告：`research/qu_yuan_tomb_geography_triangulation_round24.md`。
+
+## 第二十五轮：明清方志与屈原墓地名校勘
+
+新增报告：[第二十五轮方志与地名校勘](research/qu_yuan_gazetteer_toponym_crosscheck_round25.md)。
+
+## 第二十六轮：1983年考古报告与墓碑编号对应
+
+新增报告：[第二十六轮：1983年考古报告、墓号体系与清代碑刻对应审查](research/qu_yuan_excavation_register_and_stele_mapping_round26.md)。
+
+## 第二十七轮：1986年考古报告内容交叉核验
+
+新增报告：[第二十七轮：1986年汨罗山墓葬发掘报告的公开材料复核](research/qu_yuan_1986_excavation_report_content_crosscheck_round27.md)。
+
+## 第二十八轮：1867年碑记与历史汨罗山地名冲突
+
+新增报告：[第二十八轮：1867年墓碑、烈女岭与历史汨罗山的地名冲突](research/qu_yuan_historical_miluoshan_lienvling_toponym_conflict_round28.md)。
+
+## 第二十九轮：凤凰局第三图文本—坐标联合配准
+
+新增报告：[第二十九轮：1881年凤凰局第三图的文本—坐标联合配准](research/qu_yuan_phoenix_bureau_map_georeferencing_round29.md)。
+
+## 第三十轮：凤凰局第三图原始扫描本定位
+
+新增报告：[第三十轮：凤凰局第三图原始扫描本定位与像素配准准备](research/qu_yuan_phoenix_map_original_scan_acquisition_round30.md)。
+
+## 第三十一轮：原始扫描访问与尺度校验修正
+
+新增报告：[第三十一轮：原始扫描文件可访问性审查与凤凰局尺度校验修正](research/qu_yuan_phoenix_map_accessibility_and_scale_audit_round31.md)。
+
+## 第三十二轮：全书扫描与凤凰局地图卷次识别
+
+新增报告：[第三十二轮：湘阴县图志全书扫描与凤凰局地图卷次识别](research/qu_yuan_nlc_volume_sequence_and_full_scan_sources_round32.md)。
