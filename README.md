@@ -45,3 +45,7 @@
 ## 第二十八轮：1867年碑记与历史汨罗山地名冲突
 
 新增报告：[第二十八轮：1867年墓碑、烈女岭与历史汨罗山的地名冲突](research/qu_yuan_historical_miluoshan_lienvling_toponym_conflict_round28.md)。
+
+## 第二十九轮：凤凰局第三图文本—坐标联合配准
+
+新增报告：[第二十九轮：1881年凤凰局第三图的文本—坐标联合配准](research/qu_yuan_phoenix_bureau_map_georeferencing_round29.md)。
