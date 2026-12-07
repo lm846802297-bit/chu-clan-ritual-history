@@ -33,3 +33,7 @@
 ## 第二十五轮：明清方志与屈原墓地名校勘
 
 新增报告：[第二十五轮方志与地名校勘](research/qu_yuan_gazetteer_toponym_crosscheck_round25.md)。
+
+## 第二十六轮：1983年考古报告与墓碑编号对应
+
+新增报告：[第二十六轮：1983年考古报告、墓号体系与清代碑刻对应审查](research/qu_yuan_excavation_register_and_stele_mapping_round26.md)。
