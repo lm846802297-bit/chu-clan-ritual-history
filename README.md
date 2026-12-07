@@ -57,3 +57,7 @@
 ## 第三十一轮：原始扫描访问与尺度校验修正
 
 新增报告：[第三十一轮：原始扫描文件可访问性审查与凤凰局尺度校验修正](research/qu_yuan_phoenix_map_accessibility_and_scale_audit_round31.md)。
+
+## 第三十二轮：全书扫描与凤凰局地图卷次识别
+
+新增报告：[第三十二轮：湘阴县图志全书扫描与凤凰局地图卷次识别](research/qu_yuan_nlc_volume_sequence_and_full_scan_sources_round32.md)。
