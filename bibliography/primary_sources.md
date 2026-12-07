@@ -121,3 +121,14 @@
 - [岳阳市文物保护单位名录](https://www.yueyang.gov.cn/yywh/whyc/wh/content_381927.html)：列城江城遗址（今川山坪镇常公村）及汨罗山战国墓。
 - [罗子国城遗址](https://daj.yueyang.gov.cn/6658/60205/content_1664484.html)，岳阳市档案局：将古罗城定位于今屈原管理区马头槽，记1957年试掘、1994年科学发掘。
 - 陈连洛，〈从大同北魏永固陵制看古代的长度单位〉，《山西大同大学学报（社会科学版）》2009年第3期；《计量学报》转载说明：https://www.jlxbzz.cn/zonghexinwen/2022/0424/822.html。
+
+## 屈原墓葬与汨罗历史地理方志（第二十五轮）
+
+- [康熙《长沙府志》卷二十](https://www.shidianguji.com/book/NA02622/chapter/1kthozvlp303j)：转录《水经注》汨水、玉笥山、屈潭／罗渊及屈原庙前碑的记载；该段记庙和碑，不直接记墓。
+- [《明一统志》卷六十三（四库本）](https://wk.100ke.info/zh-hans/%E6%98%8E%E4%B8%80%E7%B5%B1%E5%BF%97_%28%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC%29/%E5%8D%B763)：现存文本记屈原墓在汨罗江、与原庙相对，碑额题“三闾墓”；须与光绪《湘阴县图志》的概述异文分开。
+- [雍正《湖广通志》卷十一（1733）](https://hhl.cnkgraph.com/Book/%E5%8F%B2%E9%83%A8/%E5%9C%B0%E7%90%86%E9%A1%9E/%E6%B9%96%E5%BB%A3%E9%80%9A%E5%BF%97/140/KR2k0046_011)：记汨罗山在县北七十里、汨罗江畔，上有屈原墓；玉笥山在屈潭之左。
+- [道光《湘阴县志》卷六](https://www.shidianguji.com/zh/book/NLG312001072342/chapter/1li7of5ur1qnz)：分列汨罗山、玉笥山、烈女岭／黑鱼岭、屈潭、沈沙港等地名。
+- [道光《湘阴县志》卷三十四（扫描页内卷题）](https://upload.wikimedia.org/wikipedia/commons/9/9e/NLC403-312001072342-49742_%E6%B9%98%E9%99%B0%E7%B8%A3%E5%BF%97_%E6%B8%85%E9%81%93%E5%85%893%E5%B9%B4%281823%29_%E5%8D%B7%E4%B8%89%E5%8D%81%E4%BA%94.pdf)：记烈女岭屈原墓及乾隆二十二年（1757）立墓碑；扫描文件名标卷三十五，页内卷题为三十四。
+- [嘉庆《湖南通志》卷二百一（1820）](https://www.shidianguji.com/book/NLG312001076073/chapter/1ljw0ecl3fbpr)：辨析《水经注》《通典》《明一统志》所记不同碑刻；本轮更正此前误标为光绪本。
+- [光绪《湘阴县图志》卷一](https://www.shidianguji.com/book/NLG312001072345/chapter/1li7vm4o2c3se)及[卷三十](https://www.shidianguji.com/book/NLG312001072345/chapter/1li7vptcye7m1)：列历史城址、河道变迁，并概述《明一统志》屈原墓条；其概述与现存总志文字不完全相同。
+- [湖南省文化和旅游厅：汨罗市新发现一处商代晚期墓地（2022）](https://whhlyt.hunan.gov.cn/news/gzdt/202205/t20220530_24762990.html)：黑鱼岭商代晚期墓地发掘25座墓，人骨腐朽无存；与道光方志“黑鱼岭”是否同一地理点尚未确认。
