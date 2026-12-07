@@ -120,3 +120,11 @@ Commons文件详情页进一步显示：
 本轮同时修正第二十九轮对“30里／42里”的尺度解释：此前所比较的是斜向内部参考点距离，不构成地图比例尺验证。
 
 详细报告：\`research/qu_yuan_phoenix_map_original_scan_acquisition_round30.md\`；区域级地图关系仍见第二十九轮报告。
+
+## 第三十二轮补充：书内卷次与替代全书扫描（2026-12-08）
+
+卷首目录明确卷第三为“县北十一局分图”，凤凰局属于县北十一局。NLC单卷文件名／Volume字段标“卷四”，但Description字段及PDF正文标“卷第三／舆图三”，据此将文件分册标签与书内实际卷次分开记录。
+
+另找到Commons全书合订扫描（1003页、566.17 MB）、CLC86全书扫描获取页（1003页、565.9 MB）及Guzhige六册影印获取页。当前仍未取得PDF二进制，目标图页码与像素配准未完成。
+
+详见：`research/qu_yuan_nlc_volume_sequence_and_full_scan_sources_round32.md`。
