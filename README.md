@@ -8,7 +8,7 @@
 | [世系](genealogy/qu_clan_genealogy.md) · [人物表](genealogy/historical_persons.csv) · [群体登记](genealogy/historical_groups.csv) | 区分个人、候选身份与语料／分析群体 |
 | [仪式术语](institutions/wu_xi_zhu_zong_zhenren.md) · [莫敖](institutions/moao.md) · [左徒](institutions/zuotu.md) · [三闾大夫](institutions/sanlu_dafu.md) | 职官对照 |
 | [包山](excavated_sources/baoshan_bamboo_slips.md) · [望山](excavated_sources/wangshan_bamboo_slips.md) · [葛陵](excavated_sources/geling_bamboo_slips.md) · [《楚居》](excavated_sources/qinghua_chuji.md) · [金文](excavated_sources/bronze_inscriptions.md) | 材料索引 |
-| [原始材料](bibliography/primary_sources.md) · [研究文献](bibliography/secondary_literature.md) · [证据表](evidence/evidence_register.csv) · [包山简号对照表](evidence/baoshan_slip_concordance.csv) · [贞人跨墓案例](evidence/diviner_network_cases.csv) · [待考清单](evidence/unresolved_claims.md) · [日志](docs/research_log.md) | 校勘与追踪 |
+| [原始材料](bibliography/primary_sources.md) · [研究文献](bibliography/secondary_literature.md) · [论文初稿](manuscripts/hengzhou_gendered_ritual_and_lisao_draft_01.md) · [证据表](evidence/evidence_register.csv) · [包山简号对照表](evidence/baoshan_slip_concordance.csv) · [贞人跨墓案例](evidence/diviner_network_cases.csv) · [待考清单](evidence/unresolved_claims.md) · [日志](docs/research_log.md) | 校勘与追踪 |
 
 证据等级针对**该条材料能支持的具体命题**。A = 已核对的原始文本、铭文或权威整理本直接记载；B = 有明确出处和定位的可靠学术释读或多源转写，关键字形、编联或解释仍待进一步核验；C = 主要依赖二手汇总，或存在尚未解决的字形、编号、句读冲突；D = 具体学术研究报告了相关出土材料，但本项目尚未独立核对原简、完整整理本或图版；E = 礼制规范或比较材料，可用于制度比较，不直接证明楚国某一具体历史事件。D、E 是材料使用方式的标记，不与 A—C 作简单的高低排序。
 
