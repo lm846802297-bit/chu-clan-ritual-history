@@ -53,3 +53,7 @@
 ## 第三十轮：凤凰局第三图原始扫描本定位
 
 新增报告：[第三十轮：凤凰局第三图原始扫描本定位与像素配准准备](research/qu_yuan_phoenix_map_original_scan_acquisition_round30.md)。
+
+## 第三十一轮：原始扫描访问与尺度校验修正
+
+新增报告：[第三十一轮：原始扫描文件可访问性审查与凤凰局尺度校验修正](research/qu_yuan_phoenix_map_accessibility_and_scale_audit_round31.md)。
