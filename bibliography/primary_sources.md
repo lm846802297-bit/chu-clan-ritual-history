@@ -108,3 +108,9 @@
 
 
 - [贾谊《吊屈原赋》并序](https://zh.wikisource.org/zh-hans/吊屈原赋)：序称“屈原，楚贤臣也”，正文称“侧闻屈原兮，自沈汨罗”。用于追踪西汉初年屈原地方记忆；“侧闻”显示贾谊依据流传信息，并非战国事件的同期见证。
+
+
+- [国务院2019年第八批全国重点文物保护单位名录](https://app.www.gov.cn/govdata/gov/201910/16/449618/article.html)：正式列“汨罗山墓群”，时代为战国。
+- [《水经注》卷三十八](https://www.shidianguji.com/book/CADAL02086646/chapter/1laz9zz8vc7je)：记屈潭、屈原庙与庙前碑；本段未记屈原冢。
+- [《元和郡县图志》卷二十七](https://www.shidianguji.com/book/NLG312001056832/chapter/1l320e7m8t25g)：记“屈原冢在县北七十一里”。
+- [《方舆胜览》卷二十三](https://www.wenlinshe.com/chapter/skqs_shibu/fang-yu-sheng-lan/juan-23.html)：本轮公开页面未能直接读取湘阴县条“屈原冢”段落；相关“或谓楚人招魂葬焉”文字目前依2024年地方史文章转引，待原文逐字校勘。

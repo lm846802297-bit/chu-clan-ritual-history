@@ -343,3 +343,11 @@
 
 
 - Martin Kern and Stephen Owen, eds., *Qu Yuan and the Chuci: New Approaches* (Leiden/Boston: Brill, 2024). 见导论“Qu Yuan and the Chuci”pp.1–15：概述历史屈原作为战国楚国贵族大臣的主流中间立场，并指出作品归属须逐篇审查；另见Martin Kern, “Reconstructing Qu Yuan,” pp.16–97：指出目前已知先秦传世文本与楚地出土简帛没有明确提及屈原，认为《史记》是最重要的系统传记来源但材料复合，同时不认为有充分理由否定约前300年楚廷存在历史屈原：[导论](https://www.academia.edu/108799972/Qu_Yuan_and_the_Chuci_Introduction)；[第一章](https://www.academia.edu/108799988/Reconstructing_Qu_Yuan)。
+
+
+- [国务院关于公布第八批全国重点文物保护单位的通知](https://app.www.gov.cn/govdata/gov/201910/16/449618/article.html)，2019-10-16：列“汨罗山墓群”，时代为战国。
+- [在罗城遗址，探寻屈原人生的最后时光](https://whhlyt.hunan.gov.cn/whhlyt/news/mtjj/202101/t20210111_14136239.html)，湖南省文化和旅游厅，2021-01-11：引考古负责人盛伟说明汨罗山十二座封土堆为战国高等级楚墓，不能排除其中存在屈原墓的可能性。
+- [忠魂葬于罗子国：探寻“屈原十二疑冢”的历史](https://www.miluo.gov.cn/25308/25309/25315/29639/content_1336656.html)，汨罗市政府网站，2018：记1953年11号墓说法、墓碑年代及1983年考古工作；其中1953年墓号认定属于地方学者的回忆性转述，原碑与报告尚未核实。
+- [岳阳市市、县级文物保护单位一览表](https://www.yueyang.gov.cn/yywh/whyc/wh/content_381927.html)：列乌龟山战国墓群、河泊坛遗址、晒尸墩遗址。
+- [屈原文化：后世纪念](https://www.ycbwg.com/collections/quyuan_culture/detail.html?id=4&type=4)，宜昌博物馆：记秭归凤凰山屈原墓重建于1827年，1976年及2006年迁建。
+- 彭仁满：《中国第一屈原墓的千古疑案》，《新湖南》，2024-04-10：https://www.hunantoday.cn/news/xhn/202404/19742602.html。提出河泊潭与乌龟山候选墓地的地方历史地理解释；作为待检验假说，不作为墓主人考古鉴定。
