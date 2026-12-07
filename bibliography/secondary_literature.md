@@ -340,3 +340,6 @@
 - 湖南省地方志编纂院：〈清同治九年《茶陵州志》出版发行〉，2016年1月12日。确认1870年重修本为二十四卷、福昌主修、谭钟麟等纂修、最后存刻版本及茶陵县档案馆孤本馆藏；2015年出版翻印、点注和白话整理本：[官方说明](https://dfz.hunan.gov.cn/xxgk_71525/gzdt/201603/t20160307_2926902.html)。
 
 - 常建华：〈明代湖广地区的宗族与族谱〉，《中国社会科学院大学学报》2026年第3期。第一节直接引录嘉靖《茶陵州志》“祭礼不备，士大夫家间举古礼行之”，并将其解释为包括祖先祭祀之礼：[学报正式页面](https://xbbjb.ucass.edu.cn/info/1265/3891.htm)；[作者授权转载](https://www.aisixiang.com/data/175129.html)。
+
+
+- Martin Kern and Stephen Owen, eds., *Qu Yuan and the Chuci: New Approaches* (Leiden/Boston: Brill, 2024). 见导论“Qu Yuan and the Chuci”pp.1–15：概述历史屈原作为战国楚国贵族大臣的主流中间立场，并指出作品归属须逐篇审查；另见Martin Kern, “Reconstructing Qu Yuan,” pp.16–97：指出目前已知先秦传世文本与楚地出土简帛没有明确提及屈原，认为《史记》是最重要的系统传记来源但材料复合，同时不认为有充分理由否定约前300年楚廷存在历史屈原：[导论](https://www.academia.edu/108799972/Qu_Yuan_and_the_Chuci_Introduction)；[第一章](https://www.academia.edu/108799988/Reconstructing_Qu_Yuan)。
