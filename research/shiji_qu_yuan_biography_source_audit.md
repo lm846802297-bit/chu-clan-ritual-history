@@ -138,3 +138,27 @@
 - [刘明：〈汉初屈原形象书写与《离骚》早期流传〉](https://www.cssn.cn/skgz/bwyc/202307/t20230719_5668974.shtml)，2023-07-19。
 - [杨宇洁：〈论屈原传记的多元化衍生〉](https://xass.cbpt.cnki.net/portal/journal/portal/client/paper/8d5ed32a061a818a34daeafce741a1a3)，2024。
 - [Meihui Liu, “Was Suicide the Only Ending?: Plural ‘Qu Yuan’ Figures and Sima Qian’s Choice”](https://www.cambridge.org/core/journals/early-china/article/abs/was-suicide-the-only-ending-plural-qu-yuan-figures-and-sima-qians-choice/3EEAF12A6C26D1A676BD24C6C888A60E), *Early China*, 2026, DOI: 10.1017/eac.2026.10040.
+
+
+## 九、第二十二轮：2024—2026年研究对屈原传记来源的更新
+
+### 1. Kern 2024：“Reconstructing Qu Yuan”
+
+Martin Kern在《Qu Yuan and the Chuci: New Approaches》第一章指出，目前已知的先秦传世文本没有明确提及历史屈原；已发现的楚地战国竹、木、帛书也没有明确提及屈原；目前没有已知先秦时期归于屈原名下的诗歌文本痕迹。
+
+Kern认为，《史记》是目前最重要的历史屈原传记来源，但传记由多种材料拼合，不能完全协调“屈原／屈平”、作品归属和放逐时间。Kern同时表示，没有特别理由否定约公元前300年楚国朝廷中存在历史屈原。
+
+### 2. Kern与Owen 2024年导论
+
+导论概述楚辞研究的主流中间立场：历史屈原作为战国楚国贵族大臣确实存在；作品归属方面，至少《离骚》或较小部分诗歌可能出自其手，其余名下篇章应逐篇审查。
+
+### 3. Meihui Liu 2026
+
+Liu将《史记》传记中的不一致解释为司马迁所采用材料的异质性，特别是《楚辞》中多个第一人称抒情主体的差异。她认为司马迁从多元传统中选择材料，形成一个以自沉结局为中心的相对统一屈原形象。当前已核Cambridge正式摘要和DOI，全文尚未取得。
+
+### 4. 本轮方法论结论
+
+- “没有先秦同期记载”意味着历史细节缺少独立同期核验，不等于历史人物必然不存在。
+- 《史记》卷40、70与卷84的互见属于同一部史书的内部材料，不能计作多个独立外证。
+- 《渔父》的三闾大夫称谓与王逸后注，应与《史记》本传的左徒记载分开。
+- 《离骚》第一人称及其他《楚辞》诗篇的作者归属，不能由历史人物存在自动推出。
