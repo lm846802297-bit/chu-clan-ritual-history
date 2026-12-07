@@ -29,3 +29,7 @@
 ## 第二十四轮：屈原冢历史地理定位
 
 新增报告：`research/qu_yuan_tomb_geography_triangulation_round24.md`。
+
+## 第二十五轮：明清方志与屈原墓地名校勘
+
+新增报告：[第二十五轮方志与地名校勘](research/qu_yuan_gazetteer_toponym_crosscheck_round25.md)。
