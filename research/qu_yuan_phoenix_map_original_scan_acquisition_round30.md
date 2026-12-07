@@ -88,3 +88,9 @@
 当前不发布任何由古地图图面直接读取的现代墓址坐标。像素级配准需要原始PDF页图进入本地计算环境后才能完成。
 
 本轮不重新计算上一轮已经核实的现代控制点间距离，也不重复建立凤凰局地名矩阵。
+
+## 第三十一轮补充：Commons文件元数据与访问状态（2026-12-08）
+
+Commons文件详情页确认Volume字段为“卷四”，Description字段却写“卷第三／舆图”；该元数据差异已登记。容器网络无法解析upload.wikimedia.org，web阅读接口亦无法打开原始PDF或页面缩略图，故仍未取得PDF二进制。
+
+详见：`research/qu_yuan_phoenix_map_accessibility_and_scale_audit_round31.md`。
