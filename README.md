@@ -41,3 +41,7 @@
 ## 第二十七轮：1986年考古报告内容交叉核验
 
 新增报告：[第二十七轮：1986年汨罗山墓葬发掘报告的公开材料复核](research/qu_yuan_1986_excavation_report_content_crosscheck_round27.md)。
+
+## 第二十八轮：1867年碑记与历史汨罗山地名冲突
+
+新增报告：[第二十八轮：1867年墓碑、烈女岭与历史汨罗山的地名冲突](research/qu_yuan_historical_miluoshan_lienvling_toponym_conflict_round28.md)。
