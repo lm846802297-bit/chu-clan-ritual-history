@@ -49,3 +49,7 @@
 ## 第二十九轮：凤凰局第三图文本—坐标联合配准
 
 新增报告：[第二十九轮：1881年凤凰局第三图的文本—坐标联合配准](research/qu_yuan_phoenix_bureau_map_georeferencing_round29.md)。
+
+## 第三十轮：凤凰局第三图原始扫描本定位
+
+新增报告：[第三十轮：凤凰局第三图原始扫描本定位与像素配准准备](research/qu_yuan_phoenix_map_original_scan_acquisition_round30.md)。
